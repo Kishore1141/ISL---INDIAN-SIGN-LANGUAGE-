@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Themes -------------------------------------------------------------
+   Colours are RGB triplets so Tailwind can add opacity (bg-cyanx/20).
+   --accent / --accent-2 / --accent-3 feed cyanx / violetx / emeraldx. */
+:root, html[data-theme="dark"] {
+  color-scheme: dark;
+  --navy-950: 7 11 20; --navy-900: 8 13 27; --navy-800: 17 27 50; --navy-700: 23 35 63;
+  --accent: 53 214 245; --accent-2: 146 117 255; --accent-3: 32 201 151;
+  --body-bg: #070b14; --body-fg: #f8fafc;
+  --glass-top: rgba(17,27,50,.72); --glass-bottom: rgba(17,27,50,.52); --glass-line: rgba(148,163,184,.16);
+}
+html[data-theme="aurora"] {
+  color-scheme: dark;
+  --navy-950: 4 16 14; --navy-900: 6 20 18; --navy-800: 12 38 34; --navy-700: 18 54 48;
+  --accent: 52 211 153; --accent-2: 34 211 238; --accent-3: 190 242 100;
+  --body-bg: #04100e; --body-fg: #f0fdf9;
+  --glass-top: rgba(12,38,34,.72); --glass-bottom: rgba(12,38,34,.52); --glass-line: rgba(110,231,183,.18);
+}
+html[data-theme="sunset"] {
+  color-scheme: dark;
+  --navy-950: 20 9 16; --navy-900: 24 11 20; --navy-800: 44 20 34; --navy-700: 62 28 46;
+  --accent: 251 146 60; --accent-2: 244 114 182; --accent-3: 250 204 21;
+  --body-bg: #140910; --body-fg: #fff7ed;
+  --glass-top: rgba(44,20,34,.72); --glass-bottom: rgba(44,20,34,.52); --glass-line: rgba(253,186,116,.18);
+}
+html[data-theme="royal"] {
+  color-scheme: dark;
+  --navy-950: 11 8 30; --navy-900: 14 10 38; --navy-800: 28 22 66; --navy-700: 40 32 90;
+  --accent: 167 139 250; --accent-2: 96 165 250; --accent-3: 52 211 153;
+  --body-bg: #0b081e; --body-fg: #f5f3ff;
+  --glass-top: rgba(28,22,66,.72); --glass-bottom: rgba(28,22,66,.52); --glass-line: rgba(196,181,253,.2);
+}
+html[data-theme="light"] {
+  color-scheme: light;
+  --navy-950: 226 232 240; --navy-900: 241 245 249; --navy-800: 255 255 255; --navy-700: 226 232 240;
+  --accent: 8 145 178; --accent-2: 109 74 240; --accent-3: 13 148 107;
+  --body-bg: #f4f7fb; --body-fg: #0b1222;
+  --glass-top: rgba(255,255,255,.9); --glass-bottom: rgba(255,255,255,.7); --glass-line: rgba(15,23,42,.08);
+}
+
+body {
+  @apply antialiased font-sans;
+  background: var(--body-bg);
+  color: var(--body-fg);
+  transition: background-color .35s ease, color .35s ease;
+}
+
+/* Ambient background */
+.ambient {
+  background:
+    radial-gradient(900px 500px at 10% -10%, rgb(var(--accent) / .14), transparent 60%),
+    radial-gradient(800px 500px at 110% 10%, rgb(var(--accent-2) / .16), transparent 60%),
+    radial-gradient(700px 500px at 50% 120%, rgb(var(--accent-3) / .10), transparent 60%);
+}
+html[data-theme="light"] .ambient {
+  background:
+    radial-gradient(900px 500px at 10% -10%, rgb(var(--accent) / .16), transparent 60%),
+    radial-gradient(800px 500px at 110% 10%, rgb(var(--accent-2) / .12), transparent 60%);
+}
+
+/* Glass panels */
+.glass {
+  background: linear-gradient(180deg, var(--glass-top), var(--glass-bottom));
+  border: 1px solid var(--glass-line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glow-border { position: relative; }
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(120deg, rgb(var(--accent)), rgb(var(--accent-2)), rgb(var(--accent-3)), rgb(var(--accent)));
+  background-size: 300% 300%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: gradientShift 6s linear infinite;
+  opacity: .7;
+  pointer-events: none;
+}
+@keyframes gradientShift { to { background-position: 300% 0; } }
+
+.text-gradient {
+  background: linear-gradient(90deg, rgb(var(--accent)), rgb(var(--accent-2)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid rgb(var(--accent));
+  outline-offset: 2px;
+}
+
+/* Light theme: re-map the dark-UI utility colours so text and borders stay readable */
+html[data-theme="light"] .text-slate-100,
+html[data-theme="light"] .text-slate-200,
+html[data-theme="light"] .text-slate-300 { color: rgb(30 41 59); }
+html[data-theme="light"] .text-muted { color: #64748b; }
+html[data-theme="light"] .text-white { color: rgb(15 23 42); }
+html[data-theme="light"] .text-navy-900,
+html[data-theme="light"] [class*="from-cyanx"].text-navy-900 { color: #fff; }
+html[data-theme="light"] [class*="border-white"] { border-color: rgba(15, 23, 42, .12); }
+html[data-theme="light"] [class*="divide-white"] > * + * { border-color: rgba(15, 23, 42, .08); }
+html[data-theme="light"] [class*="bg-white/"] { background-color: rgba(15, 23, 42, .05); }
+
+/* 3D tilt cards (perspective is set by the .tilt-scene parent) */
+.tilt-scene { perspective: 900px; }
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform .18s ease-out, box-shadow .25s ease;
+  will-change: transform;
+}
+.tilt-card:hover { box-shadow: 0 24px 60px -24px rgb(var(--accent) / .45); }
+.tilt-card > * { transform: translateZ(18px); }
+
+/* Reduce motion for users who ask for it */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+html.large-text { font-size: 19px; }
+html.high-contrast body { background: #000; color: #fff; }
+html.high-contrast .glass { background: #000; border-color: #fff; }
+
+/* Thin scrollbar for long lists (Training clips) */
+.scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(var(--accent) / .35) transparent; }
+.scroll-thin::-webkit-scrollbar { width: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: rgb(var(--accent) / .35); border-radius: 9999px; }
+.scroll-thin::-webkit-scrollbar-track { background: transparent; }
+
+/* Click ripple on buttons */
+.ripple-dot {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, .35);
+  transform: scale(0);
+  animation: rippleOut .6s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes rippleOut { to { transform: scale(1); opacity: 0; } }
+
+/* Draggable things show a grab cursor */
+.grab { cursor: grab; }
+.grab:active { cursor: grabbing; }

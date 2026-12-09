@@ -1,0 +1,293 @@
+{
+ "note": "Measurements from each clip, not sign labels. Distances are divided by face height. Face landmarks are from a side-profile-friendly detector; profile views carry less expression detail.",
+ "clips": [
+  {
+   "file": "HELLO_YOU_HOW/988b1f30-1_hello_you_how.mp4",
+   "gloss": "HELLO YOU HOW",
+   "frames": 93,
+   "face_frames": 93,
+   "hand_frames": 37,
+   "mouth_open": {
+    "mean": 0.0401,
+    "p10": 0.0118,
+    "p90": 0.084
+   },
+   "mouth_width": {
+    "mean": 0.1907,
+    "p10": 0.1796,
+    "p90": 0.1984
+   },
+   "brow_height": {
+    "mean": 0.1053,
+    "p10": 0.0983,
+    "p90": 0.1109
+   },
+   "eye_open": {
+    "mean": 0.0396,
+    "p10": 0.0293,
+    "p90": 0.0476
+   },
+   "hand_to_mouth": {
+    "mean": 0.6949,
+    "p10": 0.4531,
+    "p90": 1.134
+   }
+  },
+  {
+   "file": "HELLO_YOU_HOW/0aa3aa77-1_hello_you_how_2.mp4",
+   "gloss": "HELLO YOU HOW",
+   "frames": 102,
+   "face_frames": 102,
+   "hand_frames": 61,
+   "mouth_open": {
+    "mean": 0.0321,
+    "p10": 0.0097,
+    "p90": 0.052
+   },
+   "mouth_width": {
+    "mean": 0.1237,
+    "p10": 0.1092,
+    "p90": 0.1362
+   },
+   "brow_height": {
+    "mean": 0.1263,
+    "p10": 0.1156,
+    "p90": 0.1369
+   },
+   "eye_open": {
+    "mean": 0.0272,
+    "p10": 0.0227,
+    "p90": 0.0318
+   },
+   "hand_to_mouth": {
+    "mean": 0.8564,
+    "p10": 0.4254,
+    "p90": 1.5856
+   }
+  },
+  {
+   "file": "HOME_WELCOME/8edc619d-2_Home_welcome.mp4",
+   "gloss": "HOME WELCOME",
+   "frames": 114,
+   "face_frames": 114,
+   "hand_frames": 70,
+   "mouth_open": {
+    "mean": 0.0419,
+    "p10": 0.0157,
+    "p90": 0.0891
+   },
+   "mouth_width": {
+    "mean": 0.192,
+    "p10": 0.1838,
+    "p90": 0.2005
+   },
+   "brow_height": {
+    "mean": 0.1019,
+    "p10": 0.0918,
+    "p90": 0.1117
+   },
+   "eye_open": {
+    "mean": 0.0427,
+    "p10": 0.0328,
+    "p90": 0.05
+   },
+   "hand_to_mouth": {
+    "mean": 0.5122,
+    "p10": 0.2571,
+    "p90": 0.8331
+   }
+  },
+  {
+   "file": "FAMILY_BIG/65fa55b4-3_family_big.mp4",
+   "gloss": "FAMILY BIG",
+   "frames": 99,
+   "face_frames": 99,
+   "hand_frames": 66,
+   "mouth_open": {
+    "mean": 0.0269,
+    "p10": 0.009,
+    "p90": 0.0492
+   },
+   "mouth_width": {
+    "mean": 0.1773,
+    "p10": 0.1641,
+    "p90": 0.1921
+   },
+   "brow_height": {
+    "mean": 0.1099,
+    "p10": 0.1037,
+    "p90": 0.1181
+   },
+   "eye_open": {
+    "mean": 0.0434,
+    "p10": 0.0347,
+    "p90": 0.0525
+   },
+   "hand_to_mouth": {
+    "mean": 0.3821,
+    "p10": 0.107,
+    "p90": 0.6623
+   }
+  },
+  {
+   "file": "FAMILY_BIG/92f094a1-3_family_big2.mp4",
+   "gloss": "FAMILY BIG",
+   "frames": 129,
+   "face_frames": 114,
+   "hand_frames": 71,
+   "mouth_open": {
+    "mean": 0.0132,
+    "p10": 0.0023,
+    "p90": 0.0352
+   },
+   "mouth_width": {
+    "mean": 0.1379,
+    "p10": 0.1188,
+    "p90": 0.1646
+   },
+   "brow_height": {
+    "mean": 0.1275,
+    "p10": 0.1084,
+    "p90": 0.1422
+   },
+   "eye_open": {
+    "mean": 0.033,
+    "p10": 0.0271,
+    "p90": 0.0385
+   },
+   "hand_to_mouth": {
+    "mean": 0.4483,
+    "p10": 0.2512,
+    "p90": 0.7468
+   }
+  },
+  {
+   "file": "MOTHER_FOOD_COOK/0f369508-4_mother_food_cook-_Copy.mp4",
+   "gloss": "MOTHER FOOD COOK",
+   "frames": 147,
+   "face_frames": 147,
+   "hand_frames": 15,
+   "mouth_open": {
+    "mean": 0.0268,
+    "p10": 0.0077,
+    "p90": 0.0515
+   },
+   "mouth_width": {
+    "mean": 0.1288,
+    "p10": 0.12,
+    "p90": 0.1375
+   },
+   "brow_height": {
+    "mean": 0.1281,
+    "p10": 0.1168,
+    "p90": 0.1395
+   },
+   "eye_open": {
+    "mean": 0.029,
+    "p10": 0.0209,
+    "p90": 0.038
+   },
+   "hand_to_mouth": {
+    "mean": 0.885,
+    "p10": 0.2469,
+    "p90": 1.2679
+   }
+  },
+  {
+   "file": "BOY_SHORT/1d78b99c-5_boy_short.mp4",
+   "gloss": "BOY SHORT",
+   "frames": 177,
+   "face_frames": 177,
+   "hand_frames": 129,
+   "mouth_open": {
+    "mean": 0.0277,
+    "p10": 0.0075,
+    "p90": 0.0685
+   },
+   "mouth_width": {
+    "mean": 0.1787,
+    "p10": 0.1644,
+    "p90": 0.1923
+   },
+   "brow_height": {
+    "mean": 0.1058,
+    "p10": 0.0991,
+    "p90": 0.1128
+   },
+   "eye_open": {
+    "mean": 0.0391,
+    "p10": 0.0279,
+    "p90": 0.051
+   },
+   "hand_to_mouth": {
+    "mean": 0.6548,
+    "p10": 0.1198,
+    "p90": 1.1472
+   }
+  },
+  {
+   "file": "BOY_SHORT/38c3efd4-5_boy_short2.mp4",
+   "gloss": "BOY SHORT",
+   "frames": 177,
+   "face_frames": 145,
+   "hand_frames": 109,
+   "mouth_open": {
+    "mean": 0.0281,
+    "p10": 0.0151,
+    "p90": 0.0421
+   },
+   "mouth_width": {
+    "mean": 0.1289,
+    "p10": 0.1095,
+    "p90": 0.1575
+   },
+   "brow_height": {
+    "mean": 0.1306,
+    "p10": 0.1173,
+    "p90": 0.1446
+   },
+   "eye_open": {
+    "mean": 0.0313,
+    "p10": 0.0237,
+    "p90": 0.0389
+   },
+   "hand_to_mouth": {
+    "mean": 0.7968,
+    "p10": 0.3839,
+    "p90": 1.399
+   }
+  },
+  {
+   "file": "SLEEP_WELL/sleep_well.mp4",
+   "gloss": "SLEEP WELL",
+   "frames": 105,
+   "face_frames": 102,
+   "hand_frames": 70,
+   "mouth_open": {
+    "mean": 0.0397,
+    "p10": 0.013,
+    "p90": 0.0775
+   },
+   "mouth_width": {
+    "mean": 0.19,
+    "p10": 0.1814,
+    "p90": 0.2017
+   },
+   "brow_height": {
+    "mean": 0.1078,
+    "p10": 0.0975,
+    "p90": 0.1287
+   },
+   "eye_open": {
+    "mean": 0.0385,
+    "p10": 0.0223,
+    "p90": 0.049
+   },
+   "hand_to_mouth": {
+    "mean": 0.5364,
+    "p10": 0.2769,
+    "p90": 0.7372
+   }
+  }
+ ]
+}

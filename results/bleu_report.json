@@ -1,0 +1,849 @@
+{
+  "generated_at": "2026-12-08 21:46:15",
+  "model": {
+    "attention": "bahdanau",
+    "embed_dim": 64,
+    "hidden_dim": 128,
+    "encoder": "BiGRU",
+    "decoder": "GRU",
+    "trainable_params": 571676,
+    "src_vocab": 413,
+    "tgt_vocab": 476,
+    "epochs_run": 99,
+    "best_val_loss": 0.9381
+  },
+  "test_size": 101,
+  "beam_width": 3,
+  "corpus_bleu": {
+    "greedy": 53.61,
+    "beam": 54.42,
+    "signature": "BLEU = 54.42 78.9/60.2/49.3/39.3 (BP = 0.988 ratio = 0.988 hyp_len = 662 ref_len = 670)"
+  },
+  "exact_match_beam_pct": 17.8,
+  "sentences": [
+    {
+      "gloss": "MEDICINE THIS AFTERNOON TAKE QUESTION",
+      "reference": "Should I take this medicine in the afternoon?",
+      "prediction_beam": "Should I take this medicine in the evening?",
+      "prediction_greedy": "Should I take this medicine in the evening?",
+      "sentence_bleu_beam": 75.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "GLASSES MY WHERE",
+      "reference": "Where is my glasses?",
+      "prediction_beam": "Where are my project file?",
+      "prediction_greedy": "Where are my project file?",
+      "sentence_bleu_beam": 10.68,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "AMIT YOU KNOW QUESTION",
+      "reference": "Do you know Amit?",
+      "prediction_beam": "Do you know Deepak?",
+      "prediction_greedy": "Do you know Deepak?",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "NAME MY ANJALI",
+      "reference": "My name is Anjali.",
+      "prediction_beam": "My name is Anjali.",
+      "prediction_greedy": "My name is Anjali.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "PRESCRIPTION GIVE PLEASE",
+      "reference": "Please give me the prescription.",
+      "prediction_beam": "Please give me your charger.",
+      "prediction_greedy": "Please give me your charger.",
+      "sentence_bleu_beam": 32.47,
+      "oov_gloss_tokens": [
+        "PRESCRIPTION"
+      ]
+    },
+    {
+      "gloss": "WINDOW OPEN PLEASE",
+      "reference": "Please open the window.",
+      "prediction_beam": "Please shut the door.",
+      "prediction_greedy": "Please shut the door.",
+      "sentence_bleu_beam": 14.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "BIOLOGY NOTES SHARE PLEASE",
+      "reference": "Please share the Biology notes.",
+      "prediction_beam": "Please share the Biology notes.",
+      "prediction_greedy": "Please share the Biology notes.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DOCTOR HAND CHECK PLEASE",
+      "reference": "Doctor, please check my hand.",
+      "prediction_beam": "Doctor, please check my throat.",
+      "prediction_greedy": "Doctor, please check my throat.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "YESTERDAY SCIENCE CLASS ME MISS",
+      "reference": "I missed the Science class yesterday.",
+      "prediction_beam": "I missed the Science class yesterday.",
+      "prediction_greedy": "I missed the Science class yesterday.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ECONOMICS ASSIGNMENT FINISH ALREADY",
+      "reference": "I have already finished the Economics assignment.",
+      "prediction_beam": "I have already finished the Statistics assignment.",
+      "prediction_greedy": "I have already finished the Science assignment.",
+      "sentence_bleu_beam": 59.46,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "PRICE GLASSES THIS HOW-MUCH",
+      "reference": "How much do these glasses cost?",
+      "prediction_beam": "How much does this phone cost?",
+      "prediction_greedy": "How much does this phone cost?",
+      "sentence_bleu_beam": 18.58,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "YESTERDAY FROM NECK PAIN START",
+      "reference": "My neck pain started yesterday.",
+      "prediction_beam": "My neck pain started yesterday.",
+      "prediction_greedy": "My neck pain started yesterday.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DATA-SCIENCE BOOK MY WHERE",
+      "reference": "Where is my Data Science book?",
+      "prediction_beam": "Where is my Computer Science book?",
+      "prediction_greedy": "Where is my Computer Science book?",
+      "sentence_bleu_beam": 41.11,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY FEVER BETTER FEEL",
+      "reference": "My fever feels better today.",
+      "prediction_beam": "My allergy feels better today.",
+      "prediction_greedy": "My earache feels better today.",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "FINGER SWELLING HAVE",
+      "reference": "I have swelling in my finger.",
+      "prediction_beam": "I have swelling in my foot.",
+      "prediction_greedy": "I have swelling in my foot.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DOCTOR MRI SCAN WRITE",
+      "reference": "The doctor prescribed an MRI scan.",
+      "prediction_beam": "The doctor prescribed a CT scan.",
+      "prediction_greedy": "The doctor prescribed a CT scan.",
+      "sentence_bleu_beam": 30.74,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY FINGER PAIN LESS",
+      "reference": "My finger pain is less today.",
+      "prediction_beam": "My finger pain is less today.",
+      "prediction_greedy": "My finger pain is less today.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TWO DAY FROM COLD HAVE",
+      "reference": "I have had cold for two days.",
+      "prediction_beam": "I have had dizziness for two days.",
+      "prediction_greedy": "I have had dizziness for two days.",
+      "sentence_bleu_beam": 50.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "MACHINE-LEARNING SYLLABUS COMPLETE QUESTION",
+      "reference": "Is the Machine Learning syllabus complete?",
+      "prediction_beam": "Is the Mathematics syllabus complete?",
+      "prediction_greedy": "Is the Mathematics syllabus complete?",
+      "sentence_bleu_beam": 32.16,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DOCTOR SHOULDER CHECK PLEASE",
+      "reference": "Doctor, please check my shoulder.",
+      "prediction_beam": "Doctor, please check my tooth.",
+      "prediction_greedy": "Doctor, please check my tooth.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "THROAT SWELLING HAVE",
+      "reference": "I have swelling in my throat.",
+      "prediction_beam": "I have swelling in my hand.",
+      "prediction_greedy": "I have swelling in my hand.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY HISTORY LECTURE CANCEL",
+      "reference": "Today's History lecture is cancelled.",
+      "prediction_beam": "Today's Science lecture is cancelled.",
+      "prediction_greedy": "Today's Science lecture is cancelled.",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME HACKATHON READY",
+      "reference": "I am ready for the hackathon.",
+      "prediction_beam": "I am ready to the presentation.",
+      "prediction_greedy": "I am ready to the presentation.",
+      "sentence_bleu_beam": 27.78,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TOMORROW DATA-SCIENCE EXAM HAVE",
+      "reference": "I have a Data Science exam tomorrow.",
+      "prediction_beam": "I have a Data Science exam tomorrow.",
+      "prediction_greedy": "I have a Data Science exam tomorrow.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "HAND PAIN STRONG",
+      "reference": "I have a severe hand pain.",
+      "prediction_beam": "I have a severe sore throat.",
+      "prediction_greedy": "I have a severe sore throat.",
+      "sentence_bleu_beam": 43.47,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME LIBRARY GO NOW",
+      "reference": "I am going to the library now.",
+      "prediction_beam": "I am going to the library now.",
+      "prediction_greedy": "I am going to the library now.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "LAPTOP ONE BORROW CAN",
+      "reference": "Can I borrow a laptop?",
+      "prediction_beam": "Can I borrow a textbook?",
+      "prediction_greedy": "Can I borrow a textbook?",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY ENGLISH LECTURE CANCEL",
+      "reference": "Today's English lecture is cancelled.",
+      "prediction_beam": "Today's Statistics lecture is cancelled.",
+      "prediction_greedy": "Today's Data Science lecture is cancelled.",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "PRICE WATCH THIS HOW-MUCH",
+      "reference": "How much does this watch cost?",
+      "prediction_beam": "How much does this shirt cost?",
+      "prediction_greedy": "How much does this shirt cost?",
+      "sentence_bleu_beam": 48.89,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "HERE STOP PLEASE",
+      "reference": "Please stop here.",
+      "prediction_beam": "Please turn off the television.",
+      "prediction_greedy": "Please turn off the television.",
+      "sentence_bleu_beam": 9.65,
+      "oov_gloss_tokens": [
+        "HERE"
+      ]
+    },
+    {
+      "gloss": "MANISH YOU KNOW QUESTION",
+      "reference": "Do you know Manish?",
+      "prediction_beam": "Do you know Rahul tomorrow.",
+      "prediction_greedy": "Do you know Rahul tomorrow.",
+      "sentence_bleu_beam": 30.21,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME GRANDFATHER HELP WANT",
+      "reference": "I want to help my grandfather.",
+      "prediction_beam": "I want to help my doctor.",
+      "prediction_greedy": "I want to help my doctor.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY ENT DOCTOR AVAILABLE QUESTION",
+      "reference": "Is the ENT specialist available today?",
+      "prediction_beam": "Is the medical room available today?",
+      "prediction_greedy": "Is the medical room available today?",
+      "sentence_bleu_beam": 30.74,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ACCOUNTS BOOK MY WHERE",
+      "reference": "Where is my Accounts book?",
+      "prediction_beam": "Where is my Chemistry book?",
+      "prediction_greedy": "Where is my Chemistry book?",
+      "sentence_bleu_beam": 37.99,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TAP OPEN PLEASE",
+      "reference": "Please open the water tap.",
+      "prediction_beam": "Please unlock the door.",
+      "prediction_greedy": "Please unlock the door.",
+      "sentence_bleu_beam": 11.51,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "FRIEND MY NAME VIKRAM",
+      "reference": "My friend's name is Vikram.",
+      "prediction_beam": "My friend's name is coming.",
+      "prediction_greedy": "My friend's name is coming.",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "X-RAY COST HOW-MUCH",
+      "reference": "How much does the X-ray cost?",
+      "prediction_beam": "When will the practical result cost?",
+      "prediction_greedy": "When will the practical result cost?",
+      "sentence_bleu_beam": 14.54,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TRAIN KOCHI TICKET TWO GIVE PLEASE",
+      "reference": "Please give me two train tickets to Kochi.",
+      "prediction_beam": "Please give me two train tickets to Jaipur.",
+      "prediction_greedy": "Please give me two train tickets to Jaipur.",
+      "sentence_bleu_beam": 75.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "CHARGER MY BAG INSIDE",
+      "reference": "My charger is inside the bag.",
+      "prediction_beam": "My laptop is inside the bag.",
+      "prediction_greedy": "My laptop is inside the bag.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY PLAYGROUND OPEN QUESTION",
+      "reference": "Is the playground open today?",
+      "prediction_beam": "Is the playground open today?",
+      "prediction_greedy": "Is the playground open today?",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "SURESH YOU KNOW QUESTION",
+      "reference": "Do you know Suresh?",
+      "prediction_beam": "Do you know Pooja?",
+      "prediction_greedy": "Do you know Pooja?",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TRAIN PATNA TICKET TWO GIVE PLEASE",
+      "reference": "Please give me two train tickets to Patna.",
+      "prediction_beam": "Please give me two train tickets to Kolkata.",
+      "prediction_greedy": "Please give me two train tickets to Kolkata.",
+      "sentence_bleu_beam": 75.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TOOTH MY HURT",
+      "reference": "My tooth hurts.",
+      "prediction_beam": "My ear hurts.",
+      "prediction_greedy": "My ear hurts.",
+      "sentence_bleu_beam": 35.36,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ECONOMICS SYLLABUS COMPLETE QUESTION",
+      "reference": "Is the Economics syllabus complete?",
+      "prediction_beam": "Is the Physics syllabus complete?",
+      "prediction_greedy": "Is the Physics syllabus complete?",
+      "sentence_bleu_beam": 37.99,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TRAIN HYDERABAD TICKET TWO GIVE PLEASE",
+      "reference": "Please give me two train tickets to Hyderabad.",
+      "prediction_beam": "Please give me two train tickets to Kolkata.",
+      "prediction_greedy": "Please give me two train tickets to Kolkata.",
+      "sentence_bleu_beam": 75.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "FAN NOT WORK",
+      "reference": "The fan is not working.",
+      "prediction_beam": "The light is not working.",
+      "prediction_greedy": "The air is on the bag.",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ECG COST HOW-MUCH",
+      "reference": "How much does the ECG cost?",
+      "prediction_beam": "How much does the notebook cost?",
+      "prediction_greedy": "How much does the notebook cost?",
+      "sentence_bleu_beam": 48.89,
+      "oov_gloss_tokens": [
+        "ECG"
+      ]
+    },
+    {
+      "gloss": "BIOLOGY BOOK MY WHERE",
+      "reference": "Where is my Biology book?",
+      "prediction_beam": "Where is my Biology book?",
+      "prediction_greedy": "Where is my Biology book?",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "PHONE MY WHERE",
+      "reference": "Where is my phone?",
+      "prediction_beam": "Where is my shirt?",
+      "prediction_greedy": "Where is my shirt?",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "CULTURAL FEST RESULT WHEN COME",
+      "reference": "When will the cultural fest result come out?",
+      "prediction_beam": "When will the presentation result come out?",
+      "prediction_greedy": "When will the cultural fest result come out?",
+      "sentence_bleu_beam": 44.12,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DERMATOLOGIST TIME WHAT COME",
+      "reference": "What time does the dermatologist arrive?",
+      "prediction_beam": "What time does the pediatrician arrive?",
+      "prediction_greedy": "What time does the operation theatre?",
+      "sentence_bleu_beam": 48.89,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DATA-SCIENCE SYLLABUS COMPLETE QUESTION",
+      "reference": "Is the Data Science syllabus complete?",
+      "prediction_beam": "Is the principal's syllabus complete?",
+      "prediction_greedy": "Is the principal's syllabus complete?",
+      "sentence_bleu_beam": 32.16,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "STATISTICS TEACHER NAME WHAT",
+      "reference": "What is the Statistics teacher's name?",
+      "prediction_beam": "What is the Statistics teacher's name?",
+      "prediction_greedy": "What is the Statistics teacher's name?",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "NURSE X-RAY ROOM SHOW PLEASE",
+      "reference": "Nurse, please show me the X-ray room.",
+      "prediction_beam": "Nurse, please show me the X-ray room.",
+      "prediction_greedy": "Nurse, please show me the ward number five.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "MEDICINE ACIDITY GIVE PLEASE",
+      "reference": "Please give me medicine for acidity.",
+      "prediction_beam": "Please give me medicine for cough.",
+      "prediction_greedy": "Please give me medicine for cough.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "MACHINE-LEARNING QUESTION THIS DIFFICULT",
+      "reference": "This Machine Learning question is difficult.",
+      "prediction_beam": "This History question is hard.",
+      "prediction_greedy": "This History question is hard.",
+      "sentence_bleu_beam": 16.34,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TOMORROW MEERA MEET ME",
+      "reference": "I will meet Meera tomorrow.",
+      "prediction_beam": "I will meet Karan yesterday.",
+      "prediction_greedy": "I will called an yesterday.",
+      "sentence_bleu_beam": 32.47,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "CT SCAN REPORT WHEN READY",
+      "reference": "When will the CT scan report be ready?",
+      "prediction_beam": "When will the practical result come out?",
+      "prediction_greedy": "When will the practical result come out?",
+      "sentence_bleu_beam": 19.49,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ARM MY HURT",
+      "reference": "My arm hurts.",
+      "prediction_beam": "My arm hurts.",
+      "prediction_greedy": "My arm pain my changed.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY MACHINE-LEARNING LECTURE CANCEL",
+      "reference": "Today's Machine Learning lecture is cancelled.",
+      "prediction_beam": "Today's Accounts lecture is cancelled.",
+      "prediction_greedy": "Today's Accounts lecture is cancelled.",
+      "sentence_bleu_beam": 45.48,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "SYRUP TWO SPOON MORNING DRINK",
+      "reference": "Drink two spoons of syrup in the morning.",
+      "prediction_beam": "Drink two spoons of syrup in the evening.",
+      "prediction_greedy": "Drink two spoons of syrup in the evening.",
+      "sentence_bleu_beam": 75.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "NURSE EMERGENCY ROOM SHOW PLEASE",
+      "reference": "Nurse, please show me the emergency room.",
+      "prediction_beam": "Nurse, please show me the emergency room.",
+      "prediction_greedy": "Nurse, please show me the emergency room.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY EYES PAIN LESS",
+      "reference": "My eye pain is less today.",
+      "prediction_beam": "My headache is less today.",
+      "prediction_greedy": "My back pain is less today.",
+      "sentence_bleu_beam": 45.48,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME INTERVIEW READY",
+      "reference": "I am ready for the interview.",
+      "prediction_beam": "I am ready for the canteen.",
+      "prediction_greedy": "I am ready for the canteen.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "HEAD PAIN STRONG",
+      "reference": "I have a severe headache.",
+      "prediction_beam": "I have a severe stomach pain.",
+      "prediction_greedy": "I have a severe stomach pain.",
+      "sentence_bleu_beam": 43.47,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME BANANA LIKE",
+      "reference": "I like a banana.",
+      "prediction_beam": "I like rice.",
+      "prediction_greedy": "I like rice.",
+      "sentence_bleu_beam": 27.53,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DOCTOR FINGER CHECK PLEASE",
+      "reference": "Doctor, please check my finger.",
+      "prediction_beam": "Doctor, please check my throat.",
+      "prediction_greedy": "Doctor, please check my throat.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME APPLE LIKE",
+      "reference": "I like an apple.",
+      "prediction_beam": "I like sweets.",
+      "prediction_greedy": "I like sweets.",
+      "sentence_bleu_beam": 27.53,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "AI SYLLABUS COMPLETE QUESTION",
+      "reference": "Is the Artificial Intelligence syllabus complete?",
+      "prediction_beam": "Is the pediatrician available today?",
+      "prediction_greedy": "Is the pediatrician available today?",
+      "sentence_bleu_beam": 15.21,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME FRUIT LIKE NOT",
+      "reference": "I do not like fruit.",
+      "prediction_beam": "I do not like fruit.",
+      "prediction_greedy": "I do not like fruit.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "EAR SWELLING HAVE",
+      "reference": "I have swelling in my ear.",
+      "prediction_beam": "I have swelling in my tooth.",
+      "prediction_greedy": "I have swelling in my tooth.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "PRICE SHOES THIS HOW-MUCH",
+      "reference": "How much do these shoes cost?",
+      "prediction_beam": "How you from you?",
+      "prediction_greedy": "How you are you?",
+      "sentence_bleu_beam": 8.52,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "YOU UNDERSTAND QUESTION",
+      "reference": "Do you understand?",
+      "prediction_beam": "Do you agree?",
+      "prediction_greedy": "Do you agree?",
+      "sentence_bleu_beam": 35.36,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME PRACTICAL READY",
+      "reference": "I am ready for the practical.",
+      "prediction_beam": "Please give an blood sugar.",
+      "prediction_greedy": "Please give a blood test.",
+      "sentence_bleu_beam": 6.87,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "AUNT MY HOSPITAL COME",
+      "reference": "My aunt is coming to the hospital.",
+      "prediction_beam": "My teacher is inside the bag.",
+      "prediction_greedy": "My teacher is inside the bag.",
+      "sentence_bleu_beam": 8.05,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "GROUP PROJECT PARTNER WHO",
+      "reference": "Who is my group project partner?",
+      "prediction_beam": "I came already paid the evening.",
+      "prediction_greedy": "I came already paid the project file.",
+      "sentence_bleu_beam": 0.0,
+      "oov_gloss_tokens": [
+        "GROUP",
+        "PARTNER",
+        "WHO"
+      ]
+    },
+    {
+      "gloss": "CHEST MY HURT",
+      "reference": "My chest hurts.",
+      "prediction_beam": "My chest hurts.",
+      "prediction_greedy": "My chest hurts.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "FLIGHT LUDHIANA TIME WHAT",
+      "reference": "What time is the flight to Ludhiana?",
+      "prediction_beam": "What time is the flight to Kochi?",
+      "prediction_greedy": "What time is the flight to Kochi?",
+      "sentence_bleu_beam": 70.71,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME WORKSHOP READY",
+      "reference": "I am ready for the workshop.",
+      "prediction_beam": "The doctor is an water.",
+      "prediction_greedy": "The doctor is an water.",
+      "sentence_bleu_beam": 8.17,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY WEATHER VERY COLD",
+      "reference": "The weather is very cold today.",
+      "prediction_beam": "The weather is very hot today.",
+      "prediction_greedy": "The weather is very hot today.",
+      "sentence_bleu_beam": 48.89,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "NAME YOUR WHAT",
+      "reference": "What is your name?",
+      "prediction_beam": "What is the Science teacher's name?",
+      "prediction_greedy": "What is the Science teacher's name?",
+      "sentence_bleu_beam": 18.58,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "GRANDFATHER MY CALL PLEASE",
+      "reference": "Please call my grandfather.",
+      "prediction_beam": "Please call my teacher.",
+      "prediction_greedy": "Please call my teacher.",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ECG REPORT WHEN READY",
+      "reference": "When will the ECG report be ready?",
+      "prediction_beam": "When will the ultrasound report be ready?",
+      "prediction_greedy": "When will the urine report be ready?",
+      "sentence_bleu_beam": 50.0,
+      "oov_gloss_tokens": [
+        "ECG"
+      ]
+    },
+    {
+      "gloss": "HISTORY ASSIGNMENT FINISH ALREADY",
+      "reference": "I have already finished the History assignment.",
+      "prediction_beam": "I have already finished the History assignment.",
+      "prediction_greedy": "I have already finished the History assignment.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "CONGRATULATIONS YOU",
+      "reference": "Congratulations to you.",
+      "prediction_beam": "Take my phone.",
+      "prediction_greedy": "Take my final semester fees.",
+      "sentence_bleu_beam": 15.97,
+      "oov_gloss_tokens": [
+        "CONGRATULATIONS"
+      ]
+    },
+    {
+      "gloss": "DOCTOR INFECTION TREATMENT WHAT",
+      "reference": "Doctor, what is the treatment for an infection?",
+      "prediction_beam": "Doctor, what is the treatment for an allergy?",
+      "prediction_greedy": "Doctor, what is the treatment for an allergy?",
+      "sentence_bleu_beam": 78.25,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DOCTOR DIARRHEA TREATMENT WHAT",
+      "reference": "Doctor, what is the treatment for diarrhea?",
+      "prediction_beam": "Doctor, what is the treatment for dizziness?",
+      "prediction_greedy": "Doctor, what is the treatment for dizziness?",
+      "sentence_bleu_beam": 75.06,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY ECONOMICS LECTURE CANCEL",
+      "reference": "Today's Economics lecture is cancelled.",
+      "prediction_beam": "The Statistics lecture is cancelled.",
+      "prediction_greedy": "The Statistics lecture is cancelled.",
+      "sentence_bleu_beam": 50.81,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "DOCTOR KNEE CHECK PLEASE",
+      "reference": "Doctor, please check my knee.",
+      "prediction_beam": "Doctor, please check my ear.",
+      "prediction_greedy": "Doctor, please check my ear.",
+      "sentence_bleu_beam": 64.35,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "BILLING COUNTER WHERE",
+      "reference": "Where is the billing counter?",
+      "prediction_beam": "Where is the billing counter?",
+      "prediction_greedy": "Where is the billing counter?",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "MEDICAL ROOM WHERE",
+      "reference": "Where is the medical room?",
+      "prediction_beam": "Where is the physiotherapy room?",
+      "prediction_greedy": "Where is the physiotherapy room?",
+      "sentence_bleu_beam": 37.99,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME BREAD LIKE",
+      "reference": "I like bread.",
+      "prediction_beam": "I like bread.",
+      "prediction_greedy": "I like bread.",
+      "sentence_bleu_beam": 100.0,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "REST THREE DAY NEED",
+      "reference": "I need to rest for three days.",
+      "prediction_beam": "I take, take the final card?",
+      "prediction_greedy": "I take, take the final card?",
+      "sentence_bleu_beam": 5.52,
+      "oov_gloss_tokens": [
+        "REST"
+      ]
+    },
+    {
+      "gloss": "CALCULATOR ONE BORROW CAN",
+      "reference": "Can I borrow a calculator?",
+      "prediction_beam": "Can I borrow a notebook?",
+      "prediction_greedy": "Can I borrow a notebook?",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TOMORROW SEMINAR START TIME WHAT",
+      "reference": "What time does the seminar start tomorrow?",
+      "prediction_beam": "What time does the cultural fest start tomorrow?",
+      "prediction_greedy": "What time does the cultural fest start tomorrow?",
+      "sentence_bleu_beam": 43.17,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TOMORROW WEATHER RAIN HEAVY",
+      "reference": "The weather will be raining heavily tomorrow.",
+      "prediction_beam": "The weather will be raining windy tomorrow.",
+      "prediction_greedy": "The weather will be raining month.",
+      "sentence_bleu_beam": 59.46,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "ME CHENNAI LIVE",
+      "reference": "I live in Chennai.",
+      "prediction_beam": "I live in Ahmedabad.",
+      "prediction_greedy": "I live in Ahmedabad.",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY WEATHER RAIN HEAVY",
+      "reference": "The weather is raining heavily today.",
+      "prediction_beam": "The weather is very hot today.",
+      "prediction_greedy": "The weather is very hot today.",
+      "sentence_bleu_beam": 30.74,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "PASSPORT MY WHERE",
+      "reference": "Where is my passport?",
+      "prediction_beam": "Where is my bottle?",
+      "prediction_greedy": "Where is my bottle?",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "MOTHER MY CALL PLEASE",
+      "reference": "Please call my mother.",
+      "prediction_beam": "Please call my teacher.",
+      "prediction_greedy": "Please call my teacher.",
+      "sentence_bleu_beam": 42.73,
+      "oov_gloss_tokens": []
+    },
+    {
+      "gloss": "TODAY PHYSICS LECTURE CANCEL",
+      "reference": "Today's Physics lecture is cancelled.",
+      "prediction_beam": "Today's Biology lecture is cancelled.",
+      "prediction_greedy": "Today's Biology lecture is cancelled.",
+      "sentence_bleu_beam": 53.73,
+      "oov_gloss_tokens": []
+    }
+  ]
+}

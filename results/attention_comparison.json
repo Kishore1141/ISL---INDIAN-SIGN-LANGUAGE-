@@ -1,0 +1,24 @@
+{
+  "same_split_and_seed": true,
+  "beam_width": 3,
+  "results": [
+    {
+      "attention": "bahdanau",
+      "epochs_run": 118,
+      "best_val_loss": 0.8879,
+      "trainable_params": 569684,
+      "corpus_bleu_beam": 63.82,
+      "corpus_bleu_greedy": 61.83,
+      "exact_match_beam_pct": 36.0
+    },
+    {
+      "attention": "luong",
+      "epochs_run": 75,
+      "best_val_loss": 1.1658,
+      "trainable_params": 454740,
+      "corpus_bleu_beam": 46.23,
+      "corpus_bleu_greedy": 44.19,
+      "exact_match_beam_pct": 3.0
+    }
+  ]
+}

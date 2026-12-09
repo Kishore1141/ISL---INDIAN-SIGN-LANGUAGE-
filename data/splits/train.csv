@@ -1,0 +1,953 @@
+gloss,text
+ADMIN OFFICE ROOM NUMBER WHAT,What is the room number of the admin office?
+TWO DAY FROM FEVER HAVE,I have had fever for two days.
+ME DAL LIKE,I like dal.
+NEUROLOGIST APPOINTMENT WANT,I want an appointment with the neurologist.
+BLOOD TEST LAB WHERE,Where is the blood test lab?
+SYRUP TWO SPOON SLEEP BEFORE DRINK,Drink two spoons of syrup before sleeping.
+TODAY EXAM HALL OPEN QUESTION,Is the exam hall unlock today?
+YESTERDAY WEATHER RAIN HEAVY,The weather was raining heavily yesterday.
+WINDOW CLOSE PLEASE,Please close the window.
+STOMACH MY HURT,My stomach hurts.
+ME KOLKATA LIVE,I live in Kolkata.
+POLICE STATION WHERE,Where is the police station?
+TODAY SEMINAR HALL OPEN QUESTION,Is the seminar hall unlock today?
+TODAY COUGH BETTER FEEL,My cough feels better today.
+PHARMACY WHERE,Where is the pharmacy?
+RECEPTION WHERE,Where is the reception?
+DATA-SCIENCE TEACHER NAME WHAT,What is the Data Science teacher's name?
+FATHER MY HOME WAIT,My father is waiting at home.
+MEDICINE INFECTION GIVE PLEASE,Please give me medicine for an infection.
+BAG MY SOMEONE STEAL,Someone stole my bag.
+FRIEND MY NAME DIVYA,My friend's name is Divya.
+ME FATHER HELP WANT,I want to help my father.
+YESTERDAY NEHA CALL ME,Neha called me yesterday.
+TODAY HOSTEL OPEN QUESTION,Is the hostel unlock today?
+FRIEND MY NAME MEERA,My friend's name is Meera.
+ME PATNA LIVE,I live in Patna.
+WALLET NEW BUY WANT,I want to buy a new wallet.
+UNCLE MY CALL PLEASE,Please call my uncle.
+WHEELCHAIR ONE NEED,I need one wheelchair.
+TOMORROW WEATHER PLEASANT,The weather will be pleasant tomorrow.
+YESTERDAY FROM EAR PAIN START,My earache started yesterday.
+DENTAL CLINIC WHERE,Where is the dental clinic?
+YESTERDAY ANJALI CALL ME,Anjali called me yesterday.
+TODAY COMPUTER LECTURE CANCEL,Today's Computer Science lecture is cancelled.
+AMBULANCE CALL PLEASE,Please call an ambulance.
+TOMORROW PRIYA MEET ME,I will meet Priya tomorrow.
+SCIENCE SYLLABUS COMPLETE QUESTION,Is the Science syllabus complete?
+SCIENCE BOOK MY WHERE,Where is my Science book?
+NAME MY KAVITA,My name is Kavita.
+FRIEND MY NAME DEEPAK,My friend's name is Deepak.
+DATA-SCIENCE QUESTION THIS DIFFICULT,This Data Science question is difficult.
+DOCTOR ALLERGY TREATMENT WHAT,"Doctor, what is the treatment for an allergy?"
+SHIRT MY WHERE,Where is my shirt?
+YESTERDAY FROM THROAT PAIN START,My sore throat started yesterday.
+MATH BOOK MY WHERE,Where is my Mathematics book?
+BLOOD PRESSURE CHECK NEED,I need to check my blood pressure.
+THROAT PAIN STRONG,I have a severe sore throat.
+ME ADMIN OFFICE GO NOW,I am going to the admin office now.
+DOCTOR CHEST CHECK PLEASE,"Physician, please check my chest."
+SHOULDER MY HURT,My shoulder hurts.
+FAN OFF PLEASE,Please turn off the fan.
+ME BELIEVE NOT,I do not believe.
+TEXTBOOK YOUR GIVE PLEASE,Please give me your textbook.
+DOCTOR VOMIT TREATMENT WHAT,"Physician, what is the treatment for vomiting?"
+YESTERDAY MATH CLASS ME MISS,I missed the Mathematics class yesterday.
+COMPUTER BOOK MY WHERE,Where is my Computer Science book?
+TWO DAY FROM DIARRHEA HAVE,I have had diarrhea for two days.
+THIRD SEMESTER CHANGE,The third semester timetable has changed.
+TOMORROW WEATHER WINDY,The weather will be windy tomorrow.
+MEDICINE THIS EVENING TAKE QUESTION,Should I take this medicine in the evening?
+TRAIN TICKET TWO GIVE PLEASE,Please give me two train tickets to Chennai.
+TOMORROW HISTORY EXAM HAVE,I have a History exam tomorrow.
+YESTERDAY KOCHI FROM COME,I came from Kochi yesterday.
+ECONOMICS NOTES SHARE PLEASE,Please share the Economics notes.
+YESTERDAY ENGLISH CLASS ME MISS,I missed the English class yesterday.
+PAIN STRONG,I have a severe neck pain.
+HALL TICKET MY HOME FORGOT,I forgot my hall ticket at home.
+GRADUATION CEREMONY NEXT-MONTH,The graduation ceremony is next month.
+STAFF ROOM ROOM NUMBER WHAT,What is the room number of the staff room?
+TODAY SEMINAR HALL OPEN QUESTION,Is the seminar hall open today?
+DOCTOR MY CALL PLEASE,Please call my physician.
+DOCTOR ULTRASOUND WRITE,The doctor prescribed an ultrasound.
+BAG MY LOST,I lost my bag.
+BAG NEW BUY WANT,I want to buy a new bag.
+YESTERDAY FROM TOOTH PAIN START,My toothache started yesterday.
+NEXT-WEEK PRACTICAL SCHEDULE,The practical is scheduled for next week.
+ME SISTER HELP WANT,I want to help my sister.
+HELP ME PLEASE,Please help me.
+EYE DOCTOR TIME WHAT COME,What time does the eye specialist arrive?
+PRINCIPAL OFFICE WHERE,Where is the principal's office?
+TODAY CARDIOLOGIST AVAILABLE QUESTION,Is the cardiologist available today?
+YESTERDAY FROM SHOULDER PAIN START,My shoulder pain started yesterday.
+SEMINAR HALL WHERE,Where is the seminar hall?
+ECONOMICS BOOK MY WHERE,Where is my Economics book?
+DOCTOR LEG CHECK PLEASE,"Physician, please check my leg."
+FOURTH SEMESTER FEES PAY ALREADY,I have already paid the fourth semester fees.
+BUS THIS MUMBAI GO QUESTION,Does this bus go to Mumbai?
+INSURANCE CARD HAVE,I have an insurance card.
+TEXTBOOK ONE BORROW CAN,Can I borrow a textbook?
+CHEMISTRY QUESTION THIS DIFFICULT,This Chemistry question is difficult.
+PRICE TICKET THIS HOW-MUCH,How much does this ticket cost?
+STOMACH SWELLING HAVE,I have swelling in my stomach.
+LAB COAT MY BAG INSIDE,My lab coat is inside the bag.
+TODAY COMPUTER LAB OPEN QUESTION,Is the computer lab unlock today?
+DOCTOR CHEST CHECK PLEASE,"Doctor, please check my chest."
+YESTERDAY FROM CHEST PAIN START,My chest pain started yesterday.
+DENTIST APPOINTMENT WANT,I want an appointment with the dentist.
+MILK ONE GLASS GIVE PLEASE,Please give me one glass of milk.
+SISTER MY CALL PLEASE,Please call my sister.
+TRAIN KOLKATA TICKET TWO GIVE PLEASE,Please give me two train tickets to Kolkata.
+TOMORROW KARAN MEET ME,I will meet Karan tomorrow.
+ATM NEAR WHERE,Where is the nearest ATM?
+MEDICINE BLOOD PRESSURE HIGH GIVE PLEASE,Please give me medicine for high blood pressure.
+NEXT-WEEK INTERVIEW SCHEDULE,The interview is scheduled for next week.
+FINAL SEMESTER CHANGE,The final semester timetable has changed.
+TWO DAY FROM ASTHMA HAVE,I have had asthma for two days.
+DOCTOR BACK CHECK PLEASE,"Physician, please check my back."
+ME FRIEND HELP WANT,I want to assist my friend.
+AUNT MY CALL PLEASE,Please call my aunt.
+MEDICINE THIS MORNING TAKE QUESTION,Should I take this medicine in the morning?
+ME OPERATION THEATRE GO NEED,I need to go to the operation theatre.
+WATER BOIL DRINK DOCTOR SAY,The doctor said to drink boiled water.
+ME DEAF PERSON,I am a deaf person.
+COMPUTER LAB ROOM NUMBER WHAT,What is the room number of the computer lab?
+FRIEND MY HOME,My friend is waiting at home.
+EMERGENCY ROOM FLOOR WHICH,Which floor is the emergency room on?
+STAFF ROOM WHERE,Where is the staff room?
+SCIENCE QUESTION THIS DIFFICULT,This Science question is difficult.
+MEDICINE COUGH PLEASE,Please give me medicine for cough.
+DOCTOR EYES CHECK PLEASE,"Physician, please check my eyes."
+STATISTICS QUESTION THIS DIFFICULT,This Statistics question is hard.
+TEACHER MY CALL PLEASE,Please call my teacher.
+TODAY HAND PAIN LESS,My hand pain is less today.
+SISTER MY HOME WAIT,My sister is waiting at home.
+ROHAN YOU KNOW QUESTION,Do you know Rohan?
+FAN ON PLEASE,Please turn on the fan.
+YESTERDAY MEERA CALL ME,Meera called me yesterday.
+ME BREAD LIKE NOT,I do not like bread.
+TWO DAY FROM ACIDITY HAVE,I have had acidity for two days.
+MRI SCAN REPORT WHEN READY,When will the MRI scan report be ready?
+HELP PLEASE EMERGENCY,"Please help, it is an emergency."
+ME DOCTOR SEE NEED,I need to see a doctor.
+ME LIKE NOT,I do not like an apple.
+BUS THIS JAIPUR GO QUESTION,Does this bus go to Jaipur?
+TODAY NECK PAIN LESS,My neck pain is less today.
+DOCTOR NECK CHECK PLEASE,"Doctor, please check my neck."
+ME BANANA LIKE NOT,I do not like a banana.
+PEN MY FORGOT,I forgot my pen at home.
+ME SEMINAR HALL GO NOW,I am going to the seminar hall now.
+TODAY DERMATOLOGIST AVAILABLE QUESTION,Is the dermatologist available today?
+FLIGHT CHANDIGARH TIME WHAT,What time is the flight to Chandigarh?
+YESTERDAY PHYSICS CLASS ME MISS,I missed the Physics class yesterday.
+TODAY STOMACH PAIN LESS,My stomach ache is less today.
+BIOLOGY ASSIGNMENT FINISH ALREADY,I have already finished the Biology assignment.
+CHEMISTRY BOOK MY WHERE,Where is my Chemistry book?
+TODAY LEG PAIN,My leg pain is less today.
+FLIGHT KOCHI TIME WHAT,What time is the flight to Kochi?
+NOTEBOOK MY HOME FORGOT,I forgot my notebook at home.
+YESTERDAY WEATHER CLOUDY,The weather was cloudy yesterday.
+NURSE PHYSIOTHERAPY ROOM SHOW PLEASE,"Nurse, please show me the physiotherapy room."
+YESTERDAY AI CLASS ME MISS,I missed the Artificial Intelligence class yesterday.
+SCIENCE NOTES SHARE PLEASE,Please share the Science notes.
+DOCTOR CABIN FLOOR WHICH,Which floor is the doctor's cabin on?
+AUNT YOUR HOW,How is your aunt?
+YESTERDAY MANISH CALL ME,Manish called me yesterday.
+MEDICINE THIS SLEEP BEFORE TAKE QUESTION,Should I take this medicine before sleeping?
+DOCTOR RASH TREATMENT WHAT,"Physician, what is the treatment for a skin rash?"
+ECONOMICS QUESTION THIS DIFFICULT,This Economics question is hard.
+ME HUNGRY SWEET EAT WANT,I am hungry and want to eat sweets.
+MEDICINE THIS NIGHT TAKE QUESTION,Should I take this medicine at night?
+BUS THIS PUNE GO QUESTION,Does this bus go to Pune?
+FRIEND MY HOME WAIT,My friend is waiting at home.
+ME COUGH HAVE,I have cough.
+FOURTH SEMESTER TIMETABLE CHANGE,The fourth semester timetable has changed.
+COFFEE TWO CUP GIVE PLEASE,Please give me two cups of coffee.
+DATA-SCIENCE QUESTION THIS DIFFICULT,This Data Science question is hard.
+YESTERDAY CALL ME,Amit called me yesterday.
+HOME WELCOME,Welcome home.
+URINE TEST REPORT WHEN READY,When will the urine test report be ready?
+ME AHMEDABAD LIVE,I live in Ahmedabad.
+AI NOTES SHARE PLEASE,Please share the Artificial Intelligence notes.
+RESUME MY CHECK PLEASE,Please check my resume.
+BUS THIS CHANDIGARH GO QUESTION,Does this bus go to Chandigarh?
+FINAL SEMESTER TIMETABLE CHANGE,The final semester timetable has changed.
+YESTERDAY RAHUL CALL ME,Rahul called me yesterday.
+TABLET ONE EMPTY STOMACH TAKE,Take one tablet on an empty stomach.
+COMPUTER LAB WHERE,Where is the computer lab?
+ME WEAKNESS HAVE,I have weakness.
+TODAY AUDITORIUM OPEN QUESTION,Is the auditorium unlock today?
+DOCTOR SUGAR HIGH TREATMENT WHAT,"Physician, what is the treatment for high blood sugar?"
+ME JUICE WANT,I want juice.
+WELCOME YOU,You are welcome.
+TOMORROW PRESENTATION START TIME WHAT,What time does the presentation start tomorrow?
+TOMORROW MATH EXAM HAVE,I have a Mathematics exam tomorrow.
+TOMORROW SANJAY MEET ME,I will meet Sanjay tomorrow.
+LAB COAT MY HOME FORGOT,I forgot my lab coat at home.
+DOCTOR BLOOD PRESSURE HIGH TREATMENT WHAT,"Doctor, what is the treatment for high blood pressure?"
+AUNT MY HOME WAIT,My aunt is waiting at home.
+ME DOCTOR SEE NEED,I need to see a physician.
+ME ASTHMA HAVE,I have asthma.
+PASSPORT LOST,I lost my passport.
+UNCLE MY HOME WAIT,My uncle is waiting at home.
+TOMORROW SCIENCE EXAM HAVE,I have a Science exam tomorrow.
+DOCTOR MY CALL PLEASE,Please call my doctor.
+WATER ONE GLASS GIVE PLEASE,Please give me one glass of water.
+SHOULDER PAIN STRONG,I have a severe shoulder pain.
+TODAY KNEE PAIN LESS,My knee pain is less today.
+HISTORY QUESTION THIS DIFFICULT,This History question is difficult.
+ME WAY GIVE,"Excuse me, please give way."
+TODAY SUGAR HIGH BETTER FEEL,My high blood sugar feels better today.
+ME RICE LIKE NOT,I do not like rice.
+TOMORROW SURESH MEET ME,I will meet Suresh tomorrow.
+FRIEND MY NAME PRIYA,My friend's name is Priya.
+DOCTOR BACK CHECK PLEASE,"Doctor, please check my back."
+YESTERDAY FROM STOMACH PAIN START,My stomach ache started yesterday.
+TOMORROW ACCOUNTS EXAM HAVE,I have an Accounts exam tomorrow.
+YESTERDAY VIKRAM CALL ME,Vikram called me yesterday.
+MEDICINE ALLERGY GIVE PLEASE,Please give me medicine for an allergy.
+VIVA RESULT WHEN COME,When will the viva result come out?
+FRIEND MY MEDICAL ROOM WAIT,My friend is waiting at the medical room.
+TABLET ONE FOOD AFTER,Take one tablet after food.
+YESTERDAY WEATHER VERY COLD,The weather was very cold yesterday.
+TODAY PEDIATRICIAN AVAILABLE QUESTION,Is the pediatrician available today?
+ME UNDERSTAND NOT,I do not understand.
+DOCTOR ACIDITY TREATMENT WHAT,"Doctor, what is the treatment for acidity?"
+PRICE KEY THIS HOW-MUCH,How much does this key cost?
+LIGHT NOT WORK,The light is not working.
+ME RICE LIKE,I like rice.
+ULTRASOUND REPORT WHEN READY,When will the ultrasound report be ready?
+ME PARKING AREA GO NOW,I am going to the parking area now.
+ME WATER WANT,I want water.
+FATHER MY CALL PLEASE,Please call my father.
+ME HUNGRY BANANA EAT WANT,I am hungry and want to eat a banana.
+YESTERDAY FROM HEAD PAIN START,My headache started yesterday.
+AGAIN REPEAT PLEASE,Please repeat that again.
+AI NAME WHAT,What is the Artificial Intelligence teacher's name?
+SEMINAR HALL ROOM NUMBER WHAT,What is the room number of the seminar hall?
+DOCTOR ALLERGY TREATMENT WHAT,"Physician, what is the treatment for an allergy?"
+ME ROTI LIKE,I like roti.
+SUGAR LESS TEA GIVE,Give me tea with less sugar.
+TABLET ONE NIGHT TAKE,Take one tablet at night.
+YESTERDAY COMPUTER CLASS ME MISS,I missed the Computer Science class yesterday.
+BIOLOGY SYLLABUS COMPLETE QUESTION,Is the Biology syllabus complete?
+SCIENCE BOOK WHERE,Where is my Science book?
+PHYSICS NOTES SHARE PLEASE,Please share the Physics notes.
+ME VOMIT HAVE,I have vomiting.
+PEN YOUR GIVE PLEASE,Please give me your pen.
+TOOTH SWELLING,I have swelling in my tooth.
+JUICE TWO GLASS GIVE PLEASE,Please give me two glasses of juice.
+DOCTOR STOMACH CHECK PLEASE,"Doctor, please check my stomach."
+JUICE ONE GLASS GIVE PLEASE,Please give me one glass of juice.
+ME WARD NUMBER FIVE GO NEED,I need to go to the ward number five.
+CALCULATOR MY HOME FORGOT,I forgot my calculator at home.
+ME BILLING COUNTER GO NEED,I need to go to the billing counter.
+ME REMEMBER,I remember.
+TOMORROW CHEMISTRY EXAM,I have a Chemistry exam tomorrow.
+TOMORROW PRACTICAL START TIME WHAT,What time does the practical start tomorrow?
+FATHER MY HOSPITAL COME,My father is coming to the hospital.
+DOCTOR CABIN WHERE,Where is the doctor's cabin?
+BROTHER MY HOME WAIT,My brother is waiting at home.
+TWO DAY FROM WEAKNESS HAVE,I have had weakness for two days.
+ME HEAR,I hear.
+SHOES MY LOST,I lost my shoes.
+ME SEE,I see.
+CHARGER MY HOME FORGOT,I forgot my charger at home.
+BIRTHDAY MY TODAY,Today is my birthday.
+TODAY EYE DOCTOR AVAILABLE QUESTION,Is the eye specialist available today?
+SHOES MY WHERE,Where are my shoes?
+YESTERDAY HYDERABAD FROM COME,I came from Hyderabad yesterday.
+YESTERDAY PRIYA CALL ME,Priya called me yesterday.
+ME INFECTION HAVE,I have an infection.
+AI QUESTION THIS DIFFICULT,This Artificial Intelligence question is hard.
+TOMORROW ME AHMEDABAD GO,I am going to Ahmedabad tomorrow.
+MEDICINE VOMIT GIVE PLEASE,Please give me medicine for vomiting.
+MEDICINE DIARRHEA GIVE PLEASE,Please give me medicine for diarrhea.
+YESTERDAY ACCOUNTS CLASS ME MISS,I missed the Accounts class yesterday.
+TODAY BIOLOGY LECTURE CANCEL,Today's Biology lecture is cancelled.
+ME EYE CLINIC GO NEED,I need to go to the eye clinic.
+AI TEACHER NAME WHAT,What is the Artificial Intelligence teacher's name?
+FRIEND MY STAFF ROOM WAIT,My friend is waiting at the staff room.
+OPERATION THEATRE WHERE,Where is the operation theatre?
+ICU WHERE,Where is the ICU?
+LEG MY HURT,My leg hurts.
+PEDIATRICIAN TIME WHAT COME,What time does the pediatrician arrive?
+ORTHOPEDIC DOCTOR APPOINTMENT WANT,I want an appointment with the orthopedic physician.
+TRAIN DELHI TICKET TWO GIVE PLEASE,Please give me two train tickets to Delhi.
+YESTERDAY CHEMISTRY CLASS ME MISS,I missed the Chemistry class yesterday.
+ID-CARD ONE BORROW CAN,Can I borrow an ID card?
+YESTERDAY HISTORY CLASS ME MISS,I missed the History class yesterday.
+BACK SWELLING HAVE,I have swelling in my back.
+COFFEE THREE CUP GIVE PLEASE,Please give me three cups of coffee.
+SHOULDER STRONG,I have a severe shoulder pain.
+STOMACH MY,My stomach hurts.
+TOMORROW ME HYDERABAD GO,I am going to Hyderabad tomorrow.
+YOU KNOW QUESTION,Do you know?
+TODAY MIGRAINE BETTER FEEL,My migraine feels better today.
+TOMORROW ME MUMBAI GO,I am going to Mumbai tomorrow.
+NEXT-WEEK SCHEDULE,The presentation is scheduled for next week.
+HISTORY QUESTION THIS DIFFICULT,This History question is hard.
+ME THIRD SEMESTER STUDENT,I am a third semester student.
+DOCTOR BLOOD PRESSURE HIGH TREATMENT WHAT,"Physician, what is the treatment for high blood pressure?"
+YESTERDAY FROM LEG PAIN START,My leg pain started yesterday.
+DOCTOR TOOTH CHECK PLEASE,"Physician, please check my tooth."
+DOCTOR TREATMENT WHAT,"Doctor, what is the treatment for weakness?"
+LEG PAIN STRONG,I have a severe leg pain.
+CALCULATOR YOUR GIVE PLEASE,Please give me your calculator.
+DOCTOR THROAT CHECK PLEASE,"Physician, please check my throat."
+ME TEA WANT,I want tea.
+CHEMISTRY TEACHER NAME WHAT,What is the Chemistry teacher's name?
+MILK TWO GLASS GIVE PLEASE,Please give me two glasses of milk.
+HOW-LONG WAIT NEED,How long do I need to wait?
+EXAM HALL ROOM NUMBER WHAT,What is the room number of the exam hall?
+NURSE BILLING COUNTER SHOW PLEASE,"Nurse, please show me the billing counter."
+ME UNCLE HELP WANT,I want to help my uncle.
+YESTERDAY AHMEDABAD FROM COME,I came from Ahmedabad yesterday.
+HOSPITAL NEAR WHERE,Where is the nearest hospital?
+ME KOCHI LIVE,I live in Kochi.
+PHONE MY LOST,I lost my phone.
+ECONOMICS NAME WHAT,What is the Economics teacher's name?
+TOMORROW INTERVIEW START TIME WHAT,What time does the interview start tomorrow?
+TODAY STAFF ROOM OPEN QUESTION,Is the staff room open today?
+ME DIZZY HAVE,I have dizziness.
+AUDITORIUM ROOM NUMBER WHAT,What is the room number of the auditorium?
+TRAIN CHANDIGARH TICKET GIVE PLEASE,Please give me two train tickets to Chandigarh.
+PARKING AREA WHERE,Where is the parking area?
+NEXT-WEEK PRESENTATION SCHEDULE,The presentation is scheduled for next week.
+MEDICINE THIS FOOD AFTER TAKE QUESTION,Should I take this medicine after food?
+NECK MY HURT,My neck hurts.
+TODAY DATA-SCIENCE LECTURE CANCEL,Today's Data Science lecture is cancelled.
+ME STAFF ROOM GO NOW,I am going to the staff room now.
+YESTERDAY LUDHIANA FROM COME,I came from Ludhiana yesterday.
+ACCOUNTS NOTES SHARE PLEASE,Please share the Accounts notes.
+DOCTOR EYES CHECK PLEASE,"Doctor, please check my eyes."
+TOMORROW ME CHANDIGARH GO,I am going to Chandigarh tomorrow.
+ME SUGAR HIGH HAVE,I have high blood sugar.
+ECONOMICS QUESTION THIS DIFFICULT,This Economics question is difficult.
+SYRUP TWO SPOON EMPTY STOMACH DRINK,Drink two spoons of syrup on an empty stomach.
+YOU FROM WHERE,Where are you from?
+DOCTOR CABIN FLOOR WHICH,Which floor is the physician's cabin on?
+ME BELIEVE,I believe.
+TRAIN JAIPUR TICKET TWO GIVE PLEASE,Please give me two train tickets to Jaipur.
+TODAY RASH BETTER FEEL,My skin rash feels better today.
+ENT DOCTOR APPOINTMENT WANT,I want an appointment with the ENT specialist.
+NURSE WARD NUMBER FIVE SHOW PLEASE,"Nurse, please show me the ward number five."
+ME SECOND SEMESTER STUDENT,I am a second semester student.
+WARD NUMBER FIVE FLOOR WHICH,Which floor is the ward number five on?
+BIOLOGY QUESTION THIS DIFFICULT,This Biology question is hard.
+YOU REMEMBER QUESTION,Do you remember?
+ME RICE EAT WANT,I am hungry and want to eat rice.
+FAMILY BIG,The family is big.
+ME DOCTOR HELP WANT,I want to help my doctor.
+TOMORROW WEATHER CLOUDY,The weather will be cloudy tomorrow.
+SYRUP TWO SPOON NIGHT DRINK,Drink two spoons of syrup at night.
+PRINCIPAL OFFICE ROOM NUMBER WHAT,What is the room number of the principal's office?
+NAME MY DIVYA,My name is Divya.
+THIRD SEMESTER TIMETABLE CHANGE,The third semester timetable has changed.
+ME HOSTEL GO NOW,I am going to the hostel now.
+TABLET ONE AFTERNOON TAKE,Take one tablet in the afternoon.
+BUS THIS AHMEDABAD GO QUESTION,Does this bus go to Ahmedabad?
+ME HUNGRY BREAD EAT WANT,I am hungry and want to eat bread.
+ENGLISH BOOK MY WHERE,Where is my English book?
+MEDICINE COLD GIVE PLEASE,Please give me medicine for cold.
+BUS THIS KOCHI GO QUESTION,Does this bus go to Kochi?
+OFFICE WHERE,Where is the principal's office?
+FOOD VERY TASTY,The food is very tasty.
+CHEMISTRY ASSIGNMENT FINISH ALREADY,I have already finished the Chemistry assignment.
+DOOR CLOSE PLEASE,Please shut the door.
+ME RECEPTION GO NEED,I need to go to the reception.
+ME ROTI LIKE NOT,I do not like roti.
+COMPUTER TEACHER NAME WHAT,What is the Computer Science teacher's name?
+TODAY TOOTH PAIN LESS,My toothache is less today.
+CT SCAN COST HOW-MUCH,How much does the CT scan cost?
+FLIGHT CHENNAI TIME WHAT,What time is the flight to Chennai?
+WEATHER PLEASANT,The weather was pleasant yesterday.
+YESTERDAY SANJAY CALL ME,Sanjay called me yesterday.
+NAME MY SANJAY,My name is Sanjay.
+HALL TICKET MY BAG INSIDE,My hall ticket is inside the bag.
+BUS THIS LUCKNOW GO QUESTION,Does this bus go to Lucknow?
+ADMIN OFFICE WHERE,Where is the admin office?
+TODAY COLD BETTER FEEL,My cold feels better today.
+CHEMISTRY QUESTION THIS DIFFICULT,This Chemistry question is hard.
+ONE BORROW CAN,Can I borrow a notebook?
+DOCTOR ARM CHECK PLEASE,"Doctor, please check my arm."
+ME PUNE LIVE,I live in Pune.
+YESTERDAY ROHAN CALL ME,Rohan called me yesterday.
+PRICE UMBRELLA THIS HOW-MUCH,How much does this umbrella cost?
+TWO FROM ACIDITY HAVE,I have had acidity for two days.
+SYRUP TWO SPOON AFTERNOON DRINK,Drink two spoons of syrup in the afternoon.
+EYE DOCTOR APPOINTMENT WANT,I want an appointment with the eye specialist.
+ME EXAM READY,I am ready for the exam.
+YESTERDAY FROM ARM PAIN START,My arm pain started yesterday.
+YESTERDAY ECONOMICS CLASS ME MISS,I missed the Economics class yesterday.
+ME ICU GO NEED,I need to go to the ICU.
+TOMORROW AI EXAM HAVE,I have an Artificial Intelligence exam tomorrow.
+ROOM WHERE,Where is the physiotherapy room?
+TOMORROW MANISH MEET ME,I will meet Manish tomorrow.
+TABLET ONE SLEEP BEFORE TAKE,Take one tablet before sleeping.
+ANITA YOU KNOW QUESTION,Do you know Anita?
+TWO DAY FROM VOMIT HAVE,I have had vomiting for two days.
+ATTENDANCE MY LOW,My attendance is low.
+NAME MY ROHAN,My name is Rohan.
+PROJECT FILE MY BAG INSIDE,My project file is inside the bag.
+ME DOCTOR CABIN GO NEED,I need to go to the physician's cabin.
+PROJECT FILE ONE BORROW CAN,Can I borrow a project file?
+FRIEND MY COMPUTER LAB WAIT,My friend is waiting at the computer lab.
+CARDIOLOGIST APPOINTMENT WANT,I want an appointment with the cardiologist.
+INTERVIEW RESULT WHEN COME,When will the interview result come out?
+ME PRESENTATION READY,I am ready for the presentation.
+TWO DAY FROM ALLERGY HAVE,I have had an allergy for two days.
+SUNITA MEET ME,I will meet Sunita tomorrow.
+LAPTOP MY BAG INSIDE,My laptop is inside the bag.
+TOMORROW ANJALI MEET ME,I will meet Anjali tomorrow.
+WORKSHOP RESULT WHEN COME,When will the workshop result come out?
+THIRD SEMESTER FEES PAY ALREADY,I have already paid the third semester fees.
+HOLIDAY TOMORROW QUESTION,Is tomorrow a holiday?
+NEXT-WEEK SEMINAR SCHEDULE,The seminar is scheduled for next week.
+PRIYA YOU KNOW QUESTION,Do you know Priya?
+TODAY SHOULDER PAIN LESS,My shoulder pain is less today.
+AUTO RICKSHAW STOP PLEASE,Please stop the auto rickshaw.
+COMPUTER ASSIGNMENT FINISH ALREADY,I have already finished the Computer Science assignment.
+CHEST SWELLING HAVE,I have swelling in my chest.
+CHARGER ONE BORROW,Can I borrow a charger?
+USB DRIVE ONE BORROW CAN,Can I borrow a USB drive?
+YESTERDAY KOLKATA FROM COME,I came from Kolkata yesterday.
+ME VEGETABLES LIKE,I like vegetables.
+TV ON PLEASE,Please turn on the television.
+TODAY NEUROLOGIST AVAILABLE QUESTION,Is the neurologist available today?
+ECONOMICS TEACHER NAME WHAT,What is the Economics teacher's name?
+DOCTOR STOMACH CHECK PLEASE,"Physician, please check my stomach."
+ME HUNGRY FOOD EAT WANT,I am hungry and want to eat food.
+HISTORY BOOK MY WHERE,Where is my History book?
+NEUROLOGIST TIME WHAT COME,What time does the neurologist arrive?
+PRACTICAL RESULT WHEN COME,When will the practical result come out?
+YOU KNOW QUESTION,Do you know Divya?
+FLIGHT BENGALURU TIME WHAT,What time is the flight to Bengaluru?
+TWO DAY FROM SUGAR HIGH HAVE,I have had high blood sugar for two days.
+HAND SWELLING HAVE,I have swelling in my hand.
+ENGLISH NOTES SHARE PLEASE,Please share the English notes.
+YESTERDAY WEATHER HOT,The weather was very hot yesterday.
+DOCTOR ASTHMA TREATMENT WHAT,"Physician, what is the treatment for asthma?"
+NAME MY AMIT,My name is Amit.
+USB DRIVE YOUR GIVE PLEASE,Please give me your USB drive.
+MEDICINE NIGHT TAKE QUESTION,Should I take this medicine at night?
+TEACHER MY HOME WAIT,My teacher is waiting at home.
+LEG SWELLING HAVE,I have swelling in my leg.
+EYE CLINIC WHERE,Where is the eye clinic?
+TRAIN AHMEDABAD TICKET TWO GIVE PLEASE,Please give me two train tickets to Ahmedabad.
+SEMINAR RESULT WHEN COME,When will the seminar result come out?
+OPERATION WHEN SCHEDULE,When is the operation scheduled?
+NAME MY SNEHA,My name is Sneha.
+TIME NOW WHAT,What is the time now?
+DOCTOR MIGRAINE TREATMENT WHAT,"Doctor, what is the treatment for a migraine?"
+FRIEND MY CHEMISTRY LAB WAIT,My friend is waiting at the chemistry lab.
+FRIEND MY NAME NEHA,My friend's name is Neha.
+ME PLAYGROUND GO NOW,I am going to the playground now.
+TODAY EXAM HALL OPEN QUESTION,Is the exam hall open today?
+ORTHOPEDIC DOCTOR APPOINTMENT WANT,I want an appointment with the orthopedic doctor.
+TEA THREE CUP GIVE PLEASE,Please give me three cups of tea.
+TODAY LIBRARY OPEN QUESTION,Is the library open today?
+ME TEACHER HELP WANT,I want to help my teacher.
+YOU BELIEVE QUESTION,Do you believe?
+NURSE DENTAL CLINIC SHOW PLEASE,"Nurse, please show me the dental clinic."
+TEACHER YOUR HOW,How is your teacher?
+DOCTOR FEVER TREATMENT WHAT,"Doctor, what is the treatment for fever?"
+AI QUESTION THIS DIFFICULT,This Artificial Intelligence question is difficult.
+FROM FOOT PAIN START,My foot pain started yesterday.
+EYES PAIN STRONG,I have a severe eye pain.
+TRAIN CHANDIGARH TICKET TWO GIVE PLEASE,Please give me two train tickets to Chandigarh.
+CHEMISTRY SYLLABUS COMPLETE QUESTION,Is the Chemistry syllabus complete?
+TOMORROW ME PUNE GO,I am going to Pune tomorrow.
+TRAIN CHENNAI TICKET TWO GIVE PLEASE,Please give me two train tickets to Chennai.
+DOCTOR CT SCAN WRITE,The physician prescribed a CT scan.
+DOCTOR FEVER TREATMENT WHAT,"Physician, what is the treatment for fever?"
+TOMORROW CULTURAL FEST START TIME WHAT,What time does the cultural fest start tomorrow?
+PRICE BAG THIS HOW-MUCH,How much does this bag cost?
+ME HUNGRY APPLE EAT WANT,I am hungry and want to eat an apple.
+ME ICU GO,I need to go to the ICU.
+LAB COAT ONE CAN,Can I borrow a lab coat?
+MY DEEPAK,My name is Deepak.
+EAR PAIN STRONG,I have a severe earache.
+LAB COAT YOUR GIVE PLEASE,Please give me your lab coat.
+STATISTICS BOOK MY WHERE,Where is my Statistics book?
+YESTERDAY DATA-SCIENCE CLASS ME MISS,I missed the Data Science class yesterday.
+NOTEBOOK ONE BORROW CAN,Can I borrow a notebook?
+TOMORROW SUNITA MEET ME,I will meet Sunita tomorrow.
+OPERATION THEATRE FLOOR WHICH,Which floor is the operation theatre on?
+TOMORROW ME BHOPAL GO,I am going to Bhopal tomorrow.
+HOSTEL ROOM NUMBER WHAT,What is your hostel room number?
+GATE OPEN PLEASE,Please unlock the gate.
+DOCTOR WEAKNESS TREATMENT WHAT,"Doctor, what is the treatment for weakness?"
+UNCLE YOUR HOW,How is your uncle?
+HACKATHON RESULT WHEN COME,When will the hackathon result come out?
+CANTEEN WHERE,Where is the canteen?
+PENCIL MY HOME FORGOT,I forgot my pencil at home.
+DOCTOR EAR CHECK PLEASE,"Doctor, please check my ear."
+NURSE OPERATION THEATRE SHOW PLEASE,"Nurse, please show me the operation theatre."
+TWO DAY FROM BLOOD PRESSURE HIGH HAVE,I have had high blood pressure for two days.
+NAME MY DEEPAK,My name is Deepak.
+PHYSIOTHERAPY ROOM WHERE,Where is the physiotherapy room?
+ME DOCTOR HELP WANT,I want to help my physician.
+TOMORROW WEATHER VERY HOT,The weather will be very hot tomorrow.
+ID-CARD MY HOME FORGOT,I forgot my ID card at home.
+ME AUDITORIUM GO NOW,I am going to the auditorium now.
+EYES SWELLING HAVE,I have swelling in my eyes.
+YESTERDAY FROM FOOT PAIN START,My foot pain started yesterday.
+YESTERDAY FROM FINGER PAIN START,My finger pain started yesterday.
+TODAY INFECTION BETTER FEEL,My infection feels better today.
+DATA-SCIENCE NOTES SHARE PLEASE,Please share the Data Science notes.
+FOOD VERY TASTY,The food is very delicious.
+NOTEBOOK MY BAG INSIDE,My notebook is inside the bag.
+FRIEND MY PLAYGROUND WAIT,My friend is waiting at the playground.
+JUICE THREE GLASS GIVE PLEASE,Please give me three glasses of juice.
+EXCUSE ME WAY GIVE,"Excuse me, please give way."
+YESTERDAY WEATHER PLEASANT,The weather was pleasant yesterday.
+NURSE EYE CLINIC SHOW PLEASE,"Nurse, please show me the eye clinic."
+TODAY ORTHOPEDIC DOCTOR AVAILABLE QUESTION,Is the orthopedic physician available today?
+ME SWEET LIKE NOT,I do not like sweets.
+DOCTOR ARM CHECK PLEASE,"Physician, please check my arm."
+DOCTOR COUGH TREATMENT WHAT,"Physician, what is the treatment for cough?"
+ACCOUNTS TEACHER NAME WHAT,What is the Accounts teacher's name?
+FRIEND MY NAME MANISH,My friend's name is Manish.
+TODAY ARM PAIN LESS,My arm pain is less today.
+ULTRASOUND WHEN READY,When will the ultrasound report be ready?
+DOCTOR TOOTH CHECK PLEASE,"Doctor, please check my tooth."
+YESTERDAY DEEPAK CALL ME,Deepak called me yesterday.
+DOCTOR THROAT CHECK PLEASE,"Doctor, please check my throat."
+NURSE BLOOD TEST LAB SHOW PLEASE,"Nurse, please show me the blood test lab."
+BREATHE DIFFICULT,It is hard to breathe.
+DOCTOR LEG CHECK PLEASE,"Doctor, please check my leg."
+ME UNCLE HELP WANT,I want to assist my uncle.
+TABLET ONE FOOD AFTER TAKE,Take one tablet after food.
+NECK PAIN STRONG,I have a severe neck pain.
+SUNDAY ME FREE,I am free on Sunday.
+TWO DAY FROM BLOOD PRESSURE HAVE,I have had high blood pressure for two days.
+NURSE ICU SHOW PLEASE,"Nurse, please show me the ICU."
+METER ON PLEASE,Please turn on the meter.
+TODAY CHEMISTRY LAB OPEN QUESTION,Is the chemistry lab unlock today?
+MILK THREE GLASS GIVE PLEASE,Please give me three glasses of milk.
+PHARMACY FLOOR WHICH,Which floor is the pharmacy on?
+BUS THIS BENGALURU GO QUESTION,Does this bus go to Bengaluru?
+MATH SYLLABUS COMPLETE QUESTION,Is the Mathematics syllabus complete?
+TEACHER HOW,How is your teacher?
+TODAY ASTHMA BETTER FEEL,My asthma feels better today.
+LAB COAT MY FORGOT,I forgot my lab coat at home.
+HELP ME PLEASE,Please assist me.
+PROJECT FILE YOUR GIVE PLEASE,Please give me your project file.
+ENGLISH ASSIGNMENT FINISH ALREADY,I have already finished the English assignment.
+NEXT-WEEK SCHEDULE,The exam is scheduled for next week.
+SHIRT NEW BUY WANT,I want to buy a new shirt.
+ME PHARMACY GO NEED,I need to go to the pharmacy.
+SOUP THREE BOWL GIVE PLEASE,Please give me three bowls of soup.
+FRIEND MY HOSPITAL COME,My friend is coming to the hospital.
+TODAY PAIN LESS,My back pain is less today.
+ME APPLE LIKE NOT,I do not like an apple.
+TOMORROW KAVITA MEET ME,I will meet Kavita tomorrow.
+SCIENCE TEACHER NAME WHAT,What is the Science teacher's name?
+MEDICINE MIGRAINE GIVE PLEASE,Please give me medicine for a migraine.
+SCIENCE QUESTION THIS DIFFICULT,This Science question is hard.
+TODAY HEAD PAIN LESS,My headache is less today.
+DOCTOR URINE TEST WRITE,The physician prescribed a urine test.
+DOCTOR X-RAY WRITE,The physician prescribed an X-ray.
+CHEMISTRY LAB ROOM NUMBER WHAT,What is the room number of the chemistry lab?
+COFFEE TWO GIVE PLEASE,Please give me two cups of coffee.
+TIMETABLE NEW WHERE,Where is the new timetable?
+DOCTOR ULTRASOUND WRITE,The physician prescribed an ultrasound.
+FLIGHT DELHI TIME WHAT,What time is the flight to Delhi?
+FRIEND MY NAME AMIT,My friend's name is Amit.
+KNEE PAIN STRONG,I have a severe knee pain.
+KARAN YOU KNOW QUESTION,Do you know Karan?
+DOCTOR RASH TREATMENT WHAT,"Doctor, what is the treatment for a skin rash?"
+TOMORROW ME LUCKNOW GO,I am going to Lucknow tomorrow.
+SCIENCE ASSIGNMENT FINISH ALREADY,I have already finished the Science assignment.
+MOTHER MY HOSPITAL COME,My mother is coming to the hospital.
+ME FINAL SEMESTER STUDENT,I am a final semester student.
+ME CULTURAL FEST READY,I am ready for the cultural fest.
+ACCOUNTS ASSIGNMENT FINISH ALREADY,I have already finished the Accounts assignment.
+DOCTOR CABIN WHICH,Which floor is the doctor's cabin on?
+BREATHE DIFFICULT,It is difficult to breathe.
+WATER BOIL DRINK DOCTOR SAY,The physician said to drink boiled water.
+CARDIOLOGIST TIME WHAT COME,What time does the cardiologist arrive?
+NAME MY MEERA,My name is Meera.
+UMBRELLA MY WHERE,Where is my umbrella?
+FOOT PAIN STRONG,I have a severe foot pain.
+ACCOUNTS QUESTION THIS DIFFICULT,This Accounts question is hard.
+ME DELHI LIVE,I live in Delhi.
+NAME MY SURESH,My name is Suresh.
+DIVYA YOU KNOW QUESTION,Do you know Divya?
+TAP CLOSE PLEASE,Please close the water tap.
+STOMACH PAIN STRONG,I have a severe stomach ache.
+LAPTOP MY HOME FORGOT,I forgot my laptop at home.
+DEEPAK YOU KNOW QUESTION,Do you know Deepak?
+MEDICINE ASTHMA GIVE PLEASE,Please give me medicine for asthma.
+TODAY BACK PAIN LESS,My back pain is less today.
+COMPUTER NOTES SHARE PLEASE,Please share the Computer Science notes.
+GRANDFATHER MY HOSPITAL COME,My grandfather is coming to the hospital.
+ACCOUNTS QUESTION THIS DIFFICULT,This Accounts question is difficult.
+BUS THIS KOLKATA GO QUESTION,Does this bus go to Kolkata?
+DOCTOR URINE TEST WRITE,The doctor prescribed a urine test.
+TOMORROW HOLIDAY OFFICE,Tomorrow is an office holiday.
+FAMILY BIG,The family is large.
+YOU KNOW QUESTION,Do you know Pooja?
+THIS CHENNAI GO QUESTION,Does this bus go to Chennai?
+ALLERGY PENICILLIN ME,I am allergic to penicillin.
+TOMORROW DIVYA MEET ME,I will meet Divya tomorrow.
+PHONE NEW BUY WANT,I want to buy a new phone.
+YESTERDAY FROM HAND PAIN START,My hand pain started yesterday.
+SCHOLARSHIP FORM SUBMIT ALREADY,I have already submitted the scholarship form.
+ME AGREE,I agree.
+MEDICINE COUGH GIVE PLEASE,Please give me medicine for cough.
+FRIEND MY EXAM HALL WAIT,My friend is waiting at the exam hall.
+PROJECT DEMO SUCCESSFUL,The project demo was successful.
+YESTERDAY CHENNAI FROM COME,I came from Chennai yesterday.
+ME FATHER HELP WANT,I want to assist my father.
+BOTTLE MY WHERE,Where is my bottle?
+DOCTOR X-RAY WRITE,The doctor prescribed an X-ray.
+HALL TICKET YOUR GIVE PLEASE,Please give me your hall ticket.
+PROJECT FILE MY HOME,I forgot my project file at home.
+ME HUNGRY DAL EAT WANT,I am hungry and want to eat dal.
+RAHUL YOU KNOW QUESTION,Do you know Rahul?
+DOOR CLOSE PLEASE,Please close the door.
+YESTERDAY POOJA CALL ME,Pooja called me yesterday.
+AUDITORIUM WHERE,Where is the auditorium?
+FLIGHT PUNE TIME WHAT,What time is the flight to Pune?
+ME DAL LIKE NOT,I do not like dal.
+KEY WHERE,Where is my key?
+BUS COLLEGE LATE TODAY,The college bus is late today.
+TABLET ONE FOOD BEFORE TAKE,Take one tablet before food.
+ME DEAF,I am a deaf person.
+DOCTOR COUGH TREATMENT WHAT,"Doctor, what is the treatment for cough?"
+BIOLOGY QUESTION THIS DIFFICULT,This Biology question is difficult.
+MACHINE-LEARNING TEACHER NAME WHAT,What is the Machine Learning teacher's name?
+TODAY ACIDITY BETTER FEEL,My acidity feels better today.
+EMERGENCY ROOM WHICH,Which floor is the emergency room on?
+ME LIVE,I live in Pune.
+QUESTION THIS DIFFICULT,This Physics question is difficult.
+TOMORROW COMPUTER EXAM HAVE,I have a Computer Science exam tomorrow.
+ME COFFEE WANT,I want coffee.
+BLOOD TEST LAB FLOOR WHICH,Which floor is the blood test lab on?
+AC NOT WORK,The air conditioner is not working.
+SLEEP NOT GOOD LAST-NIGHT,I could not sleep well last night.
+TAP CLOSE PLEASE,Please shut the water tap.
+BACK MY HURT,My back hurts.
+NAME MY ANITA,My name is Anita.
+LAPTOP YOUR GIVE PLEASE,Please give me your laptop.
+MONEY CHANGE HAVE QUESTION,Do you have change?
+FLIGHT KOLKATA TIME WHAT,What time is the flight to Kolkata?
+X-RAY ROOM WHERE,Where is the X-ray room?
+STATISTICS NOTES SHARE PLEASE,Please share the Statistics notes.
+NAME MY PRIYA,My name is Priya.
+ME ACIDITY HAVE,I have acidity.
+TOMORROW BIOLOGY EXAM HAVE,I have a Biology exam tomorrow.
+ME HUNGRY RICE EAT WANT,I am hungry and want to eat rice.
+CHEST PAIN STRONG,I have a severe chest pain.
+NO PROBLEM,No problem.
+ME FRUIT LIKE,I like fruit.
+CANTEEN ROOM NUMBER WHAT,What is the room number of the canteen?
+FOOT MY HURT,My foot hurts.
+TOMORROW ANITA MEET ME,I will meet Anita tomorrow.
+DOOR OPEN PLEASE,Please open the door.
+MATH ASSIGNMENT FINISH ALREADY,I have already finished the Mathematics assignment.
+GATE OPEN PLEASE,Please open the gate.
+TOOTH SWELLING HAVE,I have swelling in my tooth.
+BLOOD TEST COST HOW-MUCH,How much does the blood test cost?
+TODAY AUDITORIUM OPEN QUESTION,Is the auditorium open today?
+NOTEBOOK YOUR GIVE PLEASE,Please give me your notebook.
+AI ASSIGNMENT FINISH ALREADY,I have already finished the Artificial Intelligence assignment.
+ME HEAR NOT,I do not hear.
+FOOT SWELLING HAVE,I have swelling in my foot.
+FRIEND MY NAME RAHUL,My friend's name is Rahul.
+HAND MY HURT,My hand hurts.
+MATH NOTES SHARE PLEASE,Please share the Mathematics notes.
+YESTERDAY ANITA CALL ME,Anita called me yesterday.
+TOMORROW VIVA START TIME WHAT,What time does the viva start tomorrow?
+ICU FLOOR WHICH,Which floor is the ICU on?
+MATH QUESTION THIS DIFFICULT,This Mathematics question is hard.
+LIGHT ON PLEASE,Please turn on the light.
+DOCTOR CT SCAN WRITE,The doctor prescribed a CT scan.
+KEY NEW BUY WANT,I want to buy a new key.
+TV OFF PLEASE,Please turn off the television.
+YESTERDAY WEATHER WINDY,The weather was windy yesterday.
+YESTERDAY SNEHA CALL ME,Sneha called me yesterday.
+YESTERDAY PUNE FROM COME,I came from Pune yesterday.
+WINDOW CLOSE PLEASE,Please shut the window.
+ME FOURTH SEMESTER STUDENT,I am a fourth semester student.
+TODAY COMPUTER LAB OPEN QUESTION,Is the computer lab open today?
+TWO DAY FROM INFECTION HAVE,I have had an infection for two days.
+TODAY THROAT PAIN LESS,My sore throat is less today.
+TOMORROW STATISTICS EXAM HAVE,I have a Statistics exam tomorrow.
+TODAY AVAILABLE QUESTION,Is the neurologist available today?
+PHYSIOTHERAPY ROOM FLOOR WHICH,Which floor is the physiotherapy room on?
+FIRST SEMESTER TIMETABLE CHANGE,The first semester timetable has changed.
+ME UNDERSTAND,I understand.
+TODAY HOSTEL OPEN QUESTION,Is the hostel open today?
+DOCTOR VOMIT TREATMENT WHAT,"Doctor, what is the treatment for vomiting?"
+TOMORROW PHYSICS EXAM HAVE,I have a Physics exam tomorrow.
+FRIEND MY NAME ROHAN,My friend's name is Rohan.
+SOUP TWO BOWL GIVE PLEASE,Please give me two bowls of soup.
+DOCTOR CABIN WHERE,Where is the physician's cabin?
+TOMORROW ENGLISH EXAM HAVE,I have an English exam tomorrow.
+INJECTION NEED QUESTION,Do I need an injection?
+MOTHER MY HOME WAIT,My mother is waiting at home.
+ME FOOD LIKE,I like food.
+ID-CARD MY BAG INSIDE,My ID card is inside the bag.
+FRIEND MY PARKING AREA WAIT,My friend is waiting at the parking area.
+YESTERDAY FROM PAIN START,My finger pain started yesterday.
+ID-CARD YOUR GIVE PLEASE,Please give me your ID card.
+PHYSICS QUESTION THIS DIFFICULT,This Physics question is hard.
+NECK SWELLING HAVE,I have swelling in my neck.
+DOCTOR HEAD CHECK PLEASE,"Physician, please check my head."
+X-RAY REPORT WHEN READY,When will the X-ray report be ready?
+TODAY WEATHER PLEASANT,The weather is pleasant today.
+BIOLOGY TEACHER NAME WHAT,What is the Biology teacher's name?
+PENCIL ONE BORROW CAN,Can I borrow a pencil?
+EYE CLINIC FLOOR WHICH,Which floor is the eye clinic on?
+SUGAR TEST REPORT READY QUESTION,Is the sugar test report ready?
+PEN MY HOME FORGOT,I forgot my pen at home.
+ME SISTER HELP WANT,I want to assist my sister.
+RECEPTION FLOOR WHICH,Which floor is the reception on?
+AI BOOK MY WHERE,Where is my Artificial Intelligence book?
+TODAY CANTEEN OPEN QUESTION,Is the canteen unlock today?
+NIGHT GOOD SLEEP WELL,"Good night, sleep well."
+HISTORY TEACHER NAME WHAT,What is the History teacher's name?
+YESTERDAY FROM BACK PAIN START,My back pain started yesterday.
+SYRUP TWO SPOON EVENING DRINK,Drink two spoons of syrup in the evening.
+NAME MY SUNITA,My name is Sunita.
+ME EXAM HALL GO NOW,I am going to the exam hall now.
+ARM SWELLING HAVE,I have swelling in my arm.
+FRIEND MY NAME SNEHA,My friend's name is Sneha.
+UMBRELLA NEW BUY WANT,I want to buy a new umbrella.
+FINAL SEMESTER PAY ALREADY,I have already paid the final semester fees.
+STATISTICS ASSIGNMENT FINISH ALREADY,I have already finished the Statistics assignment.
+TICKET NEW BUY WANT,I want to buy a new ticket.
+TODAY ALLERGY BETTER FEEL,My allergy feels better today.
+FRIEND MY HOSTEL WAIT,My friend is waiting at the hostel.
+SNEHA YOU KNOW QUESTION,Do you know Sneha?
+MEDICINE RASH GIVE PLEASE,Please give me medicine for a skin rash.
+NAME MY KARAN,My name is Karan.
+HISTORY NOTES SHARE PLEASE,Please share the History notes.
+BILLING COUNTER FLOOR WHICH,Which floor is the billing counter on?
+MY HURT,My knee hurts.
+DOCTOR DIZZY TREATMENT WHAT,"Physician, what is the treatment for dizziness?"
+YESTERDAY KARAN CALL ME,Karan called me yesterday.
+DOCTOR SUGAR HIGH TREATMENT WHAT,"Doctor, what is the treatment for high blood sugar?"
+MEDICINE THIS EMPTY STOMACH TAKE QUESTION,Should I take this medicine on an empty stomach?
+ME DENTAL CLINIC GO NEED,I need to go to the dental clinic.
+TODAY MATH LECTURE CANCEL,Today's Mathematics lecture is cancelled.
+CHARGER YOUR GIVE PLEASE,Please give me your charger.
+TODAY ACCOUNTS LECTURE CANCEL,Today's Accounts lecture is cancelled.
+TRAIN LUDHIANA TICKET TWO GIVE PLEASE,Please give me two train tickets to Ludhiana.
+BROTHER MY CALL PLEASE,Please call my brother.
+TODAY CHEST LESS,My chest pain is less today.
+MEDICINE SUGAR HIGH GIVE PLEASE,Please give me medicine for high blood sugar.
+ME FIRST SEMESTER STUDENT,I am a first semester student.
+EYES MY HURT,My eyes hurt.
+FRIEND MY LIBRARY WAIT,My friend is waiting at the library.
+BUS THIS DELHI GO QUESTION,Does this bus go to Delhi?
+YESTERDAY SUNITA CALL ME,Sunita called me yesterday.
+ME DOCTOR HELP WANT,I want to assist my doctor.
+BAG MY WHERE,Where is my bag?
+TEACHER MY HOSPITAL COME,My teacher is coming to the hospital.
+TODAY MEDICAL ROOM OPEN QUESTION,Is the medical room unlock today?
+WARD NUMBER FIVE WHERE,Where is the ward number five?
+ONLINE PAYMENT ACCEPT QUESTION,Do you accept online payment?
+YESTERDAY DELHI FROM COME,I came from Delhi yesterday.
+HEAD MY HURT,My head hurts.
+ME LUDHIANA LIVE,I live in Ludhiana.
+SIGN LANGUAGE ME USE,I use sign language.
+HELP PLEASE EMERGENCY,"Please assist, it is an emergency."
+ME FOURTH SEMESTER,I am a fourth semester student.
+SECOND SEMESTER TIMETABLE CHANGE,The second semester timetable has changed.
+LAB COAT ONE BORROW CAN,Can I borrow a lab coat?
+ENGLISH QUESTION THIS DIFFICULT,This English question is hard.
+TODAY WEAKNESS BETTER FEEL,My weakness feels better today.
+FINGER PAIN STRONG,I have a severe finger pain.
+TODAY MEDICAL ROOM OPEN QUESTION,Is the medical room open today?
+SHOES NEW BUY WANT,I want to buy new shoes.
+KEY MY LOST,I lost my key.
+TODAY CHEST PAIN LESS,My chest pain is less today.
+FRIEND MY NAME SUNITA,My friend's name is Sunita.
+TODAY AI LECTURE CANCEL,Today's Artificial Intelligence lecture is cancelled.
+PEN ONE BORROW CAN,Can I borrow a pen?
+TOOTH PAIN STRONG,I have a severe toothache.
+ME TOILET GO NEED,I need to go to the washroom.
+YESTERDAY BIOLOGY CLASS ME MISS,I missed the Biology class yesterday.
+TODAY LIBRARY OPEN QUESTION,Is the library unlock today?
+GLASSES NEW BUY WANT,I want to buy new glasses.
+PRESENTATION RESULT WHEN COME,When will the presentation result come out?
+DOCTOR HEAD CHECK PLEASE,"Doctor, please check my head."
+TODAY WEATHER VERY HOT,The weather is very hot today.
+EAR MY HURT,My ear hurts.
+TODAY DENTIST AVAILABLE QUESTION,Is the dentist available today?
+TODAY ADMIN OFFICE OPEN QUESTION,Is the admin office open today?
+TODAY CHEMISTRY LAB OPEN QUESTION,Is the chemistry lab open today?
+WATCH NEW BUY WANT,I want to buy a new watch.
+DOCTOR BLOOD TEST WRITE,The physician prescribed a blood test.
+NURSE TOILET SHOW PLEASE,"Nurse, please show me the washroom."
+PHYSICS SYLLABUS COMPLETE QUESTION,Is the Physics syllabus complete?
+RAILWAY STATION GO HOW,How do I go to the railway station?
+FRIEND MY NAME ANJALI,My friend's name is Anjali.
+TODAY CHEMISTRY LECTURE CANCEL,Today's Chemistry lecture is cancelled.
+MEDICINE FEVER GIVE PLEASE,Please give me medicine for fever.
+ME PATNA GO,I am going to Patna tomorrow.
+TODAY ORTHOPEDIC DOCTOR AVAILABLE QUESTION,Is the orthopedic doctor available today?
+ME ALLERGY HAVE,I have an allergy.
+BOOK RETURN LIBRARY TODAY,I have to return the book to the library today.
+ME HUNGRY FRUIT EAT WANT,I am hungry and want to eat fruit.
+DOCTOR MIGRAINE TREATMENT WHAT,"Physician, what is the treatment for a migraine?"
+ME FRIEND HELP WANT,I want to help my friend.
+FRIEND MY NAME SANJAY,My friend's name is Sanjay.
+EXAM RESULT WHEN COME,When will the exam result come out?
+TODAY DATA-SCIENCE LECTURE,Today's Data Science lecture is cancelled.
+BLOOD PRESSURE HIGH GIVE PLEASE,Please give me medicine for high blood pressure.
+TRAIN LUCKNOW TICKET TWO GIVE PLEASE,Please give me two train tickets to Lucknow.
+TABLET ONE EVENING TAKE,Take one tablet in the evening.
+FLIGHT JAIPUR TIME WHAT,What time is the flight to Jaipur?
+WATER THREE GLASS GIVE PLEASE,Please give me three glasses of water.
+DOCTOR ASTHMA TREATMENT WHAT,"Doctor, what is the treatment for asthma?"
+FRIEND MY PRINCIPAL OFFICE WAIT,My friend is waiting at the principal's office.
+DOCTOR NECK CHECK PLEASE,"Physician, please check my neck."
+ME BLOOD TEST LAB GO NEED,I need to go to the blood test lab.
+DOCTOR DIZZY TREATMENT WHAT,"Doctor, what is the treatment for dizziness?"
+PRICE BOTTLE THIS HOW-MUCH,How much does this bottle cost?
+MORNING GOOD,Good morning.
+NURSE PHARMACY SHOW PLEASE,"Nurse, please show me the pharmacy."
+MEDICINE THIS FOOD BEFORE TAKE QUESTION,Should I take this medicine before food?
+WIFI PASSWORD WHAT,What is the Wi-Fi password?
+CALCULATOR MY BAG INSIDE,My calculator is inside the bag.
+ENT DOCTOR TIME WHAT COME,What time does the ENT specialist arrive?
+TICKET MY LOST,I lost my ticket.
+FINGER MY HURT,My finger hurts.
+TWO DAY FROM RASH HAVE,I have had a skin rash for two days.
+ME EMERGENCY ROOM GO NEED,I need to go to the emergency room.
+ID-CARD GIVE PLEASE,Please give me your ID card.
+MEDICINE DIZZY GIVE PLEASE,Please give me medicine for dizziness.
+TODAY LEG PAIN LESS,My leg pain is less today.
+USB DRIVE MY BAG INSIDE,My USB drive is inside the bag.
+ARM PAIN STRONG,I have a severe arm pain.
+TODAY STATISTICS LECTURE CANCEL,Today's Statistics lecture is cancelled.
+BUS THIS GO QUESTION,Does this bus go to Kolkata?
+YESTERDAY AMIT CALL ME,Amit called me yesterday.
+NEXT-WEEK EXAM SCHEDULE,The exam is scheduled for next week.
+DOCTOR WEAKNESS TREATMENT WHAT,"Physician, what is the treatment for weakness?"
+PHYSICS QUESTION THIS DIFFICULT,This Physics question is difficult.
+TOMORROW EXAM START TIME WHAT,What time does the exam start tomorrow?
+LIBRARY ROOM NUMBER WHAT,What is the room number of the library?
+ME CANTEEN GO NOW,I am going to the canteen now.
+STATISTICS QUESTION THIS DIFFICULT,This Statistics question is difficult.
+TEXTBOOK MY BAG INSIDE,My textbook is inside the bag.
+BUS THIS HYDERABAD GO QUESTION,Does this bus go to Hyderabad?
+BOY SHORT,The boy is short.
+TWO DAY FROM COUGH HAVE,I have had cough for two days.
+DOCTOR EAR CHECK PLEASE,"Physician, please check my ear."
+BUS THIS CHENNAI GO QUESTION,Does this bus go to Chennai?
+NEXT-WEEK CULTURAL FEST SCHEDULE,The cultural fest is scheduled for next week.
+ME DOUBT ONE HAVE,I have one doubt.
+HALL TICKET ONE BORROW CAN,Can I borrow a hall ticket?
+NICE MEET YOU,Nice to meet you.
+SEMESTER FEES PAY ALREADY,I have already paid the fourth semester fees.
+FRIEND MY NAME ARJUN,My friend's name is Arjun.
+STATISTICS SYLLABUS COMPLETE QUESTION,Is the Statistics syllabus complete?
+BOTTLE MY LOST,I lost my bottle.
+DOOR OPEN PLEASE,Please unlock the door.
+YESTERDAY SURESH CALL ME,Suresh called me yesterday.
+PEN MY BAG INSIDE,My pen is inside the bag.
+TOMORROW POOJA MEET ME,I will meet Pooja tomorrow.
+TODAY SCIENCE LECTURE CANCEL,Today's Science lecture is cancelled.
+AFTERNOON GOOD,Good afternoon.
+FRIEND MY AUDITORIUM WAIT,My friend is waiting at the auditorium.
+MACHINE-LEARNING ASSIGNMENT FINISH ALREADY,I have already finished the Machine Learning assignment.
+TODAY VOMIT BETTER FEEL,My vomiting feels better today.
+TWO DAY FROM DIZZY HAVE,I have had dizziness for two days.
+FOOD SPICY NOT WANT,I do not want spicy food.
+TOILET WHERE,Where is the washroom?
+ME DOCTOR CABIN GO NEED,I need to go to the doctor's cabin.
+ME DIARRHEA HAVE,I have diarrhea.
+TOMORROW EXAM HAVE,I have a Statistics exam tomorrow.
+YOU AGREE QUESTION,Do you agree?
+PRICE PHONE THIS HOW-MUCH,How much does this phone cost?
+SHOULDER SWELLING HAVE,I have swelling in my shoulder.
+PLAYGROUND ROOM NUMBER WHAT,What is the room number of the playground?
+FIRST SEMESTER FEES PAY ALREADY,I have already paid the first semester fees.
+KEY MY WHERE,Where is my key?
+NURSE RECEPTION SHOW PLEASE,"Nurse, please show me the reception."
+RASH TREATMENT WHAT,"Doctor, what is the treatment for a skin rash?"
+PENCIL YOUR GIVE PLEASE,Please give me your pencil.
+TODAY PARKING AREA OPEN QUESTION,Is the parking area unlock today?
+TOMORROW MACHINE-LEARNING EXAM HAVE,I have a Machine Learning exam tomorrow.
+TWO DAY FROM MIGRAINE HAVE,I have had a migraine for two days.
+HELLO YOU HOW,"Hello, how are you?"
+TEACHER EXPLAIN AGAIN PLEASE,"Teacher, please explain that again."
+BROTHER MY HOSPITAL COME,My brother is coming to the hospital.
+BUS THIS LUDHIANA GO QUESTION,Does this bus go to Ludhiana?
+RIGHT TURN TAKE,Take a right turn.
+TODAY EAR PAIN LESS,My earache is less today.
+CHEMISTRY LAB WHERE,Where is the chemistry lab?
+TODAY FOOT PAIN LESS,My foot pain is less today.
+PARKING AREA ROOM NUMBER WHAT,What is the room number of the parking area?
+WATCH MY LOST,I lost my watch.
+YESTERDAY WEATHER VERY HOT,The weather was very hot yesterday.
+ME SWEET LIKE,I like sweets.
+YESTERDAY MACHINE-LEARNING CLASS ME MISS,I missed the Machine Learning class yesterday.
+DOCTOR BLOOD TEST WRITE,The doctor prescribed a blood test.
+TODAY PARKING AREA OPEN QUESTION,Is the parking area open today?
+ME COMPUTER LAB GO NOW,I am going to the computer lab now.
+CHARGER ONE BORROW CAN,Can I borrow a charger?
+PROJECT FILE MY HOME FORGOT,I forgot my project file at home.
+TODAY PRINCIPAL OFFICE OPEN QUESTION,Is the principal's office unlock today?
+ME MUMBAI LIVE,I live in Mumbai.
+PRICE SHIRT THIS HOW-MUCH,How much does this shirt cost?
+TODAY DIZZY BETTER FEEL,My dizziness feels better today.
+BLOOD TEST REPORT WHEN READY,When will the blood test report be ready?
+TABLET ONE MORNING TAKE,Take one tablet in the morning.
+AC OFF PLEASE,Please turn off the air conditioner.
+DENTAL CLINIC FLOOR WHICH,Which floor is the dental clinic on?
+YESTERDAY STATISTICS CLASS ME MISS,I missed the Statistics class yesterday.
+ME KNOW NOT,I do not know.
+MATH TEACHER NAME WHAT,What is the Mathematics teacher's name?
+HAPPY NEW-YEAR,Happy New Year.
+ME TEACHER HELP WANT,I want to assist my teacher.
+SECOND SEMESTER FEES PAY ALREADY,I have already paid the second semester fees.
+SYRUP TWO SPOON FOOD BEFORE DRINK,Drink two spoons of syrup before food.
+TOMORROW CHEMISTRY EXAM HAVE,I have a Chemistry exam tomorrow.
+FINAL SEMESTER FEES PAY ALREADY,I have already paid the final semester fees.
+NEHA YOU KNOW QUESTION,Do you know Neha?
+ENGLISH QUESTION THIS DIFFICULT,This English question is difficult.
+ME SEMINAR READY,I am ready for the seminar.
+ME FOOD LIKE NOT,I do not like food.
+MY HURT,My head hurts.
+FRIEND MY NAME KAVITA,My friend's name is Kavita.
+KNEE MY HURT,My knee hurts.
+WRITE PAPER ON PLEASE,Please write it on paper.
+ARJUN YOU KNOW QUESTION,Do you know Arjun?
+TODAY BLOOD PRESSURE HIGH BETTER FEEL,My high blood pressure feels better today.
+NEXT-WEEK WORKSHOP SCHEDULE,The workshop is scheduled for next week.
+MRI SCAN COST HOW-MUCH,How much does the MRI scan cost?
+DENTIST TIME WHAT COME,What time does the dentist arrive?
+TODAY CANTEEN OPEN QUESTION,Is the canteen open today?
+WALLET MY LOST,I lost my wallet.
+ME HYDERABAD LIVE,I live in Hyderabad.
+TOMORROW RAHUL MEET ME,I will meet Rahul tomorrow.
+MATH QUESTION THIS DIFFICULT,This Mathematics question is difficult.
+CHEMISTRY NOTES SHARE PLEASE,Please share the Chemistry notes.
+TODAY PRINCIPAL OFFICE OPEN QUESTION,Is the principal's office open today?
+PASSPORT MY LOST,I lost my passport.
+TODAY ADMIN OFFICE OPEN QUESTION,Is the admin office unlock today?
+TOMORROW ME PATNA GO,I am going to Patna tomorrow.
+BUS THIS PATNA GO QUESTION,Does this bus go to Patna?
+TODAY STAFF ROOM OPEN QUESTION,Is the staff room unlock today?
+ME FEVER HAVE,I have fever.
+AIRPORT FAR HOW-MUCH,How far is the airport?
+YESTERDAY JAIPUR FROM COME,I came from Jaipur yesterday.
+POOJA YOU KNOW QUESTION,Do you know Pooja?
+LIGHT OFF PLEASE,Please turn off the light.
+FRIEND AUDITORIUM WAIT,My friend is waiting at the auditorium.
+EMERGENCY ROOM WHERE,Where is the emergency room?
+YESTERDAY LUDHIANA FROM,I came from Ludhiana yesterday.
+HEAD SWELLING HAVE,I have swelling in my head.
+DOCTOR ACIDITY TREATMENT WHAT,"Physician, what is the treatment for acidity?"
+X-RAY ROOM FLOOR WHICH,Which floor is the X-ray room on?
+TEXTBOOK MY HOME FORGOT,I forgot my textbook at home.
+THROAT MY HURT,My throat hurts.
+ENGLISH TEACHER NAME WHAT,What is the English teacher's name?

@@ -1,0 +1,837 @@
+{
+ "clips_total": 142,
+ "clips_usable": 113,
+ "skipped": [
+  "BREAKFAST/06733979-breakfast.mp4",
+  "MAGIC/48614393-magic.mp4",
+  "GUN/b7a75fe7-gun.mp4",
+  "CORRUPTION/156f2495-corruption.mp4",
+  "CHEAT/564e30d9-cheat.mp4",
+  "BITE/2615bd97-bite.mp4",
+  "SLEEP/4f9005c7-sleep.mp4",
+  "CHEST/2ef0b0eb-chest.mp4",
+  "BLOOD/919804c8-blood.mp4",
+  "HIP/d91837cb-hip.mp4",
+  "CAVE/df4dbd1b-cave.mp4",
+  "SKIN/a08854e3-skin.mp4",
+  "BONE/f16e9f65-bone.mp4",
+  "NEVER/e4a31b4c-never.mp4",
+  "MOUTH/c2049ac7-mouth.mp4",
+  "ADDRESS/8647af4f-address.mp4",
+  "ARM/82995305-arm.mp4",
+  "NECK/7a36966b-neck.mp4",
+  "WAIST/853534a3-waist.mp4",
+  "HEART/8811847f-heart.mp4",
+  "COURIER/3358e5d4-courier.mp4",
+  "CERTIFICATE/16e65b59-certificate.mp4",
+  "LATE/e000e8d8-late.mp4",
+  "BENCH/a20d0048-bench.mp4",
+  "DESK/0c4e6c68-desk.mp4",
+  "CHAPTER/ae4e63ab-chapter.mp4",
+  "ERASER/e3c3811b-eraser.mp4",
+  "LEARN/7eab8f43-learn.mp4",
+  "ESSAY/1cda95e8-essay.mp4"
+ ],
+ "glosses": [
+  "ACT",
+  "ADVERTISEMENT",
+  "AIRMAIL",
+  "AMAZING",
+  "ANGRY",
+  "BACK",
+  "BAD",
+  "BALLOON",
+  "BATH",
+  "BATHROOM",
+  "BEVERAGES",
+  "BIRTHDAY",
+  "BLACKBOARD",
+  "BODY",
+  "BOOK",
+  "BORE",
+  "BRAVE",
+  "BREAD",
+  "BREATHE",
+  "BRICK",
+  "BUFFALO",
+  "CALM",
+  "CAT",
+  "CENTER",
+  "CHAIR",
+  "CHAPPAL",
+  "CHAT",
+  "CHEMISTRY",
+  "CINEMA",
+  "CIRCUS",
+  "CLEVER",
+  "CLOWN",
+  "COLLEGE",
+  "COME",
+  "CONFIDENT",
+  "COOL",
+  "COPY",
+  "COW",
+  "CRY",
+  "CUTOUT",
+  "DANCE",
+  "DIFFICULT",
+  "DISCUSS",
+  "DOLL",
+  "DRAMA",
+  "DUSTER",
+  "EAST",
+  "EASY",
+  "ELBOW",
+  "EMBROIDERY",
+  "ENJOY",
+  "EXAMINATION",
+  "EXPERIMENT",
+  "EYE",
+  "FACE",
+  "FALSE",
+  "FAMOUS",
+  "FAN",
+  "FAX",
+  "FEAR",
+  "FISHING NET",
+  "FLOOD",
+  "FOOL",
+  "FOOLISH",
+  "FUNNY",
+  "GATE",
+  "GO",
+  "GOOD",
+  "GROUP",
+  "GUILTY",
+  "HAIR",
+  "HALL",
+  "HAND",
+  "HAPPY",
+  "HARD",
+  "INFORMATION",
+  "INTEREST",
+  "JEALOUS",
+  "JOKE",
+  "KNOWLEDGE",
+  "LABORATORY",
+  "LAUGH",
+  "LEFT",
+  "LEG",
+  "LIBRARY",
+  "LIST",
+  "LUNCH BOX",
+  "MEMORIZE",
+  "NOSE",
+  "PAIN",
+  "PAISA",
+  "PATIENCE",
+  "PROUD",
+  "RIGHT",
+  "ROUND",
+  "SAD",
+  "SCULPTURE",
+  "SEE",
+  "SHOCK",
+  "SHOOTING",
+  "SHOULDER",
+  "SHY",
+  "SLY",
+  "SOAP",
+  "SORRY",
+  "STAND",
+  "SWALLOW",
+  "TOES",
+  "TONGUE",
+  "TRUE",
+  "UNDERSTAND",
+  "WELCOME",
+  "WEST"
+ ],
+ "leave_one_out": {
+  "evaluable": 0,
+  "correct": 0,
+  "accuracy_pct": null
+ },
+ "reject_above": 7.1017,
+ "per_clip": [
+  {
+   "file": "GOOD/c277f567-good.mp4",
+   "gloss": "GOOD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BEVERAGES/a022f593-beverages.mp4",
+   "gloss": "BEVERAGES",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "COW/53928c41-cow.mp4",
+   "gloss": "COW",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CAT/d471c386-cat.mp4",
+   "gloss": "CAT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BUFFALO/9c4a4346-buffalo.mp4",
+   "gloss": "BUFFALO",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "HAPPY/56e8ecc7-happy.mp4",
+   "gloss": "HAPPY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FUNNY/023b288a-funny.mp4",
+   "gloss": "FUNNY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FOOLISH/46279a61-foolish.mp4",
+   "gloss": "FOOLISH",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BREAD/83b66202-bread.mp4",
+   "gloss": "BREAD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LAUGH/cdb558ab-laugh.mp4",
+   "gloss": "LAUGH",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "JOKE/52b78578-joke.mp4",
+   "gloss": "JOKE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "JEALOUS/68557bf2-jealous.mp4",
+   "gloss": "JEALOUS",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "INTEREST/86eeb899-interest.mp4",
+   "gloss": "INTEREST",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "HARD/98795572-hard.mp4",
+   "gloss": "HARD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "GUILTY/18226464-guilty.mp4",
+   "gloss": "GUILTY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "GROUP/2f35b9d7-group.mp4",
+   "gloss": "GROUP",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "GO/983eda2e-go.mp4",
+   "gloss": "GO",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FISHING_NET/b8dbe709-fishing-net.mp4",
+   "gloss": "FISHING NET",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FLOOD/03644c3d-flood.mp4",
+   "gloss": "FLOOD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FOOL/7b49cff8-fool.mp4",
+   "gloss": "FOOL",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FEAR/73a71c2a-fear.mp4",
+   "gloss": "FEAR",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FAN/2b1d7616-fan.mp4",
+   "gloss": "FAN",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FAMOUS/0591ac38-famous.mp4",
+   "gloss": "FAMOUS",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FALSE/e5ea000e-false.mp4",
+   "gloss": "FALSE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "ENJOY/5fa595a8-enjoy.mp4",
+   "gloss": "ENJOY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "COOL/d92f4a07-cool.mp4",
+   "gloss": "COOL",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CONFIDENT/f0ace92b-confident.mp4",
+   "gloss": "CONFIDENT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "COME/173e2705-come.mp4",
+   "gloss": "COME",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CINEMA/52ce363d-cinema.mp4",
+   "gloss": "CINEMA",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CIRCUS/27aee103-circus.mp4",
+   "gloss": "CIRCUS",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CLEVER/935dc09d-clever.mp4",
+   "gloss": "CLEVER",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CLOWN/36c9fb88-clown.mp4",
+   "gloss": "CLOWN",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CHAT/f7c4da89-chat.mp4",
+   "gloss": "CHAT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CHAPPAL/9217c836-chappal.mp4",
+   "gloss": "CHAPPAL",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CHAIR/8a598e2b-chair.mp4",
+   "gloss": "CHAIR",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "EMBROIDERY/8b7657a2-embroidery.mp4",
+   "gloss": "EMBROIDERY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "DIFFICULT/8b39a1bc-difficult.mp4",
+   "gloss": "DIFFICULT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "DOLL/fbbf1619-doll.mp4",
+   "gloss": "DOLL",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "DRAMA/edec5789-drama.mp4",
+   "gloss": "DRAMA",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "EASY/63ee8bc0-easy.mp4",
+   "gloss": "EASY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CRY/2d9ab4f8-cry.mp4",
+   "gloss": "CRY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CUTOUT/639da80e-cutout.mp4",
+   "gloss": "CUTOUT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "DANCE/0eda9a5f-dance.mp4",
+   "gloss": "DANCE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "TONGUE/4cecf97b-tongue.mp4",
+   "gloss": "TONGUE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "TRUE/4d6e0de0-true.mp4",
+   "gloss": "TRUE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "ANGRY/41979e87-angry.mp4",
+   "gloss": "ANGRY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "EYE/302f6893-eye.mp4",
+   "gloss": "EYE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BATHROOM/b4af4982-bathroom.mp4",
+   "gloss": "BATHROOM",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LEFT/8342b17e-left.mp4",
+   "gloss": "LEFT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "NOSE/8eec8e92-nose.mp4",
+   "gloss": "NOSE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SCULPTURE/25dfc2c7-sculpture.mp4",
+   "gloss": "SCULPTURE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "EAST/9798a4f6-east.mp4",
+   "gloss": "EAST",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BRAVE/7d557215-brave.mp4",
+   "gloss": "BRAVE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "PROUD/733a4d95-proud.mp4",
+   "gloss": "PROUD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BREATHE/71611c39-breathe.mp4",
+   "gloss": "BREATHE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "ACT/021dcccb-act.mp4",
+   "gloss": "ACT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SOAP/53cc77f6-soap.mp4",
+   "gloss": "SOAP",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SAD/4b952b83-sad.mp4",
+   "gloss": "SAD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "GATE/383f03c6-gate.mp4",
+   "gloss": "GATE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BACK/714bbbd3-back.mp4",
+   "gloss": "BACK",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BORE/9cb95a7f-bore.mp4",
+   "gloss": "BORE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FACE/324f5352-face.mp4",
+   "gloss": "FACE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LEG/46f13ad8-leg.mp4",
+   "gloss": "LEG",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "PAISA/70ac4d05-paisa.mp4",
+   "gloss": "PAISA",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SEE/4b668d0a-see.mp4",
+   "gloss": "SEE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "WEST/9bf328bd-west.mp4",
+   "gloss": "WEST",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SHOULDER/41b52fac-shoulder.mp4",
+   "gloss": "SHOULDER",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SHY/78d9cdc1-shy.mp4",
+   "gloss": "SHY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "ELBOW/16d49c0b-elbow.mp4",
+   "gloss": "ELBOW",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SORRY/962c2a27-sorry.mp4",
+   "gloss": "SORRY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "PAIN/12dedd85-pain.mp4",
+   "gloss": "PAIN",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BIRTHDAY/8f5f2d3c-birthday.mp4",
+   "gloss": "BIRTHDAY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "RIGHT/541ec8d9-right.mp4",
+   "gloss": "RIGHT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SLY/7f6a3bb8-sly.mp4",
+   "gloss": "SLY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BODY/70354ef1-body.mp4",
+   "gloss": "BODY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "STAND/4b66df49-stand.mp4",
+   "gloss": "STAND",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "UNDERSTAND/9d542beb-understand.mp4",
+   "gloss": "UNDERSTAND",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "PATIENCE/87caaae0-patience.mp4",
+   "gloss": "PATIENCE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BATH/79322217-bath.mp4",
+   "gloss": "BATH",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SHOOTING/bd9d6d32-shooting.mp4",
+   "gloss": "SHOOTING",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SWALLOW/20900d06-swallow.mp4",
+   "gloss": "SWALLOW",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "SHOCK/3d377e57-shock.mp4",
+   "gloss": "SHOCK",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CALM/7f8eda30-calm.mp4",
+   "gloss": "CALM",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "HAND/a0663676-hand.mp4",
+   "gloss": "HAND",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BRICK/988cacc3-brick.mp4",
+   "gloss": "BRICK",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "HALL/a6983bb7-hall.mp4",
+   "gloss": "HALL",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "TOES/43d8e0d4-toes.mp4",
+   "gloss": "TOES",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BAD/86fc2067-bad.mp4",
+   "gloss": "BAD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "HAIR/97d4d31a-hair.mp4",
+   "gloss": "HAIR",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BALLOON/5d184849-balloon.mp4",
+   "gloss": "BALLOON",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "AMAZING/8f694b1a-amazing.mp4",
+   "gloss": "AMAZING",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "ROUND/8280950c-round.mp4",
+   "gloss": "ROUND",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LUNCH_BOX/aae47c26-lunch-box.mp4",
+   "gloss": "LUNCH BOX",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LIST/e4bdbb36-list.mp4",
+   "gloss": "LIST",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BOOK/7fc20eee-book.mp4",
+   "gloss": "BOOK",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CHEMISTRY/3d3c49a9-chemistry.mp4",
+   "gloss": "CHEMISTRY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LABORATORY/c53a00ed-laboratory.mp4",
+   "gloss": "LABORATORY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "MEMORIZE/43ca9d3c-memorize.mp4",
+   "gloss": "MEMORIZE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "FAX/6b27c440-fax.mp4",
+   "gloss": "FAX",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "AIRMAIL/d27d9d6b-airmail.mp4",
+   "gloss": "AIRMAIL",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "EXAMINATION/7e69a151-examination.mp4",
+   "gloss": "EXAMINATION",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "INFORMATION/cc3ff5bd-information.mp4",
+   "gloss": "INFORMATION",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "EXPERIMENT/2cb4da3e-experiment.mp4",
+   "gloss": "EXPERIMENT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "KNOWLEDGE/ed04acc9-knowledge.mp4",
+   "gloss": "KNOWLEDGE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "LIBRARY/39c2835d-library.mp4",
+   "gloss": "LIBRARY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "ADVERTISEMENT/7d462912-advertisement.mp4",
+   "gloss": "ADVERTISEMENT",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "DISCUSS/ba0e654d-discuss.mp4",
+   "gloss": "DISCUSS",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "DUSTER/86e8a001-duster.mp4",
+   "gloss": "DUSTER",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "COPY/5fe2a202-copy.mp4",
+   "gloss": "COPY",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "BLACKBOARD/c0d8de1f-blackboard.mp4",
+   "gloss": "BLACKBOARD",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "CENTER/2728ae88-center.mp4",
+   "gloss": "CENTER",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "COLLEGE/b9821c29-college.mp4",
+   "gloss": "COLLEGE",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  },
+  {
+   "file": "WELCOME/c50e17b4-welcome.mp4",
+   "gloss": "WELCOME",
+   "predicted": null,
+   "note": "only clip for this sign, so it cannot be recognized from the others"
+  }
+ ],
+ "note": "Few clips per sign. These numbers are a rough check on the pipeline, not accuracy in use."
+}

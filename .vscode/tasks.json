@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Setup Python (venv + packages)",
+      "type": "shell",
+      "windows": { "command": "py -m venv .venv ; .\\.venv\\Scripts\\python -m pip install --upgrade pip ; .\\.venv\\Scripts\\python -m pip install -r requirements.txt" },
+      "linux": { "command": "python3 -m venv .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install -r requirements.txt" },
+      "osx": { "command": "python3 -m venv .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install -r requirements.txt" },
+      "problemMatcher": []
+    },
+    {
+      "label": "2. Setup web app (npm install + build)",
+      "type": "shell",
+      "command": "npm install && npm run build",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Run server (http://127.0.0.1:5000)",
+      "type": "shell",
+      "windows": { "command": ".\\.venv\\Scripts\\python app.py" },
+      "linux": { "command": ".venv/bin/python app.py" },
+      "osx": { "command": ".venv/bin/python app.py" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "windows": { "command": ".\\.venv\\Scripts\\python -m pytest -q" },
+      "linux": { "command": ".venv/bin/python -m pytest -q" },
+      "osx": { "command": ".venv/bin/python -m pytest -q" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Retrain sign recognizer (after adding clips)",
+      "type": "shell",
+      "windows": { "command": ".\\.venv\\Scripts\\python recognition\\train.py ; .\\.venv\\Scripts\\python recognition\\export_site_data.py" },
+      "linux": { "command": ".venv/bin/python recognition/train.py && .venv/bin/python recognition/export_site_data.py" },
+      "osx": { "command": ".venv/bin/python recognition/train.py && .venv/bin/python recognition/export_site_data.py" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Web app: dev server with hot reload (http://127.0.0.1:5173)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

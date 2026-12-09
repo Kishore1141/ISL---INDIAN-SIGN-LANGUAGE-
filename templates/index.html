@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISL-Voice: Giving sign language a voice.</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<a class="skip" href="#gloss-input">Skip to input</a>
+
+<header class="site-header">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">&#129311;</span>
+    <div>
+      <h1>ISL-Voice</h1>
+      <p class="tagline">{{ tagline }}</p>
+    </div>
+  </div>
+  <button id="themeToggle" class="ghost" aria-pressed="false">Dark mode</button>
+</header>
+
+<main class="wrap">
+  {% if not ready %}
+  <div class="notice error" role="alert">{{ load_error }}</div>
+  {% endif %}
+
+  <section class="card" aria-labelledby="s1">
+    <h2 id="s1">1. Gloss input</h2>
+    <p class="hint">Type or tap the signs in signing order, for example <code>TOMORROW ME LUDHIANA GO</code>.</p>
+
+    <label for="gloss-input" class="sr">Gloss sequence</label>
+    <div class="input-row">
+      <div class="autocomplete">
+        <input id="gloss-input" type="text" autocomplete="off" spellcheck="false"
+               placeholder="e.g. YOU NAME WHAT" aria-autocomplete="list" aria-controls="suggest" aria-expanded="false">
+        <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+      </div>
+      <button id="clearBtn" class="ghost" type="button">Clear</button>
+    </div>
+
+    <div class="chips" id="chips" aria-label="Common signs"></div>
+
+    <div class="examples">
+      <span class="label">Examples:</span>
+      <button class="chip example" type="button">TOMORROW ME LUDHIANA GO</button>
+      <button class="chip example" type="button">MEDICINE WEAKNESS GIVE PLEASE</button>
+      <button class="chip example" type="button">TOMORROW KAVITA MEET ME</button>
+      <button class="chip example" type="button">LAB COAT MY HOME FORGOT</button>
+      <button class="chip example" type="button">ME HUNGRY APPLE EAT WANT</button>
+    </div>
+
+    <div class="options">
+      <label><input type="checkbox" id="showAttention"> Show attention heatmap</label>
+      <label>Decoding
+        <select id="decoding">
+          <option value="beam">Beam search (width 3)</option>
+          <option value="greedy">Greedy</option>
+        </select>
+      </label>
+      <button id="translateBtn" type="button">Translate</button>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s2">
+    <h2 id="s2">2. Translated text</h2>
+    <div id="output" class="output" aria-live="polite" aria-busy="false">
+      <p class="placeholder">Your sentence will appear here.</p>
+    </div>
+    <div id="oovBox" class="oov" hidden></div>
+    <div class="row">
+      <button id="copyBtn" class="ghost" type="button" disabled>Copy text</button>
+      <span id="copyStatus" class="status" role="status"></span>
+    </div>
+    <div id="heatmap" class="heatmap" hidden></div>
+  </section>
+
+  <section class="card" aria-labelledby="s3">
+    <h2 id="s3">3. Audio</h2>
+    <div class="row">
+      <label for="voice">Voice</label>
+      <select id="voice">
+        {% for v in voices %}<option value="{{ v }}">{{ v }}</option>{% endfor %}
+      </select>
+      <button id="speakBtn" type="button" disabled>Speak</button>
+    </div>
+    <audio id="player" controls preload="none" aria-label="Spoken translation"></audio>
+    <div class="row">
+      <button id="playPauseBtn" class="ghost" type="button" disabled>Play / pause</button>
+      <button id="replayBtn" class="ghost" type="button" disabled>Replay</button>
+      <span id="speakStatus" class="status" role="status"></span>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="s4">
+    <h2 id="s4">Recent translations</h2>
+    <ol id="history" class="history"><li class="muted">Nothing yet.</li></ol>
+    <button id="clearHistory" class="ghost" type="button">Clear history</button>
+  </section>
+
+  <section class="card" aria-labelledby="about">
+    <h2 id="about">About model</h2>
+    <div id="metrics" class="metrics"><p class="muted">Loading model results...</p></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Research and college project. Not for medical or emergency decisions. Medical sentences in the training data are flagged for review.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+ "src_vocab": 413,
+ "tgt_vocab": 476,
+ "embed_dim": 64,
+ "hidden_dim": 128,
+ "dropout": 0.2,
+ "attention": "bahdanau",
+ "max_src": 7,
+ "max_tgt": 13,
+ "best_val_loss": 0.9381,
+ "epochs_run": 99,
+ "train_seconds": 116.1
+}
